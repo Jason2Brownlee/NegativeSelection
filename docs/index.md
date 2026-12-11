@@ -9,7 +9,7 @@ This document is a living collection of ideas, methods, and mechanisms from acro
 
 > **Negative selection** is a way of discovering, choosing, or improving something by selectively eliminating, suppressing, or excluding what fails a test, violates a constraint, or contributes an unwanted property. Instead of specifying the desired outcome in full and constructing or selecting it directly, the method specifies what must go, allowing a solution, a viable set of alternatives, or an improved system to emerge from what remains. It can be deliberate or emergent, and can work alongside positive selection. The distinguishing feature is that exclusion does substantive work in reaching the outcome: mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
 
-## The common pattern
+**The common pattern**
 
 ![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
 
@@ -18,6 +18,24 @@ Across many domains, negative selection works by excluding what fails rather tha
 <!-- **Contents:** [Biology](#biology) · [Computer science](#computer-science) · [Mathematics and statistics](#mathematics-and-statistics) · [Scientific method and epistemology](#scientific-method-and-epistemology) · [Psychology and decision-making](#psychology-and-decision-making) · [Medicine and public health](#medicine-and-public-health) · [Chemistry and agriculture](#chemistry-and-agriculture) · [Engineering and design](#engineering-and-design) · [Economics and risk](#economics-and-risk) · [Ethics, law and politics](#ethics-law-and-politics) · [Religion and philosophy](#religion-and-philosophy) · [Art and literature](#art-and-literature) · [Everyday life](#everyday-life) · [Related ideas and boundaries](#related-ideas-and-boundaries) · [Further reading](#further-reading) -->
 
 <!-- Editorial rule: one idea per paragraph, a bold descriptive title, one or two sentences specifying what is excluded and what emerges, and a useful reference where possible. Prefer named, independently developed mechanisms to loose analogies. Keep conjectures and boundary cases explicit; consolidate duplicates. Update the date and contents when editing. -->
+
+**Contents:**
+
+- [Biology](#biology)
+- [Computer science](#computer-science)
+- [Mathematics and statistics](#mathematics-and-statistics)
+- [Scientific method and epistemology](#scientific-method-and-epistemology)
+- [Psychology and decision-making](#psychology-and-decision-making)
+- [Medicine and public health](#medicine-and-public-health)
+- [Chemistry and agriculture](#chemistry-and-agriculture)
+- [Engineering and design](#engineering-and-design)
+- [Economics and risk](#economics-and-risk)
+- [Ethics, law and politics](#ethics-law-and-politics)
+- [Religion and philosophy](#religion-and-philosophy)
+- [Art and literature](#art-and-literature)
+- [Everyday life](#everyday-life)
+- [Related ideas and boundaries](#related-ideas-and-boundaries)
+- [Further reading](#further-reading)
 
 ## Biology
 
@@ -207,7 +225,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ## Related ideas and boundaries
 
-Not every negative, subtractive or selective process belongs in he above list.
+Not every negative, subtractive or selective process belongs in the above list.
 
 Below are useful neighbours, limiting cases, or things that are easily confused with the principle:
 
