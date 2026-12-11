@@ -11,11 +11,9 @@ This document is a living collection of ideas, methods, and mechanisms from acro
 
 **The common pattern**
 
-![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
-
 Across many domains, negative selection works by excluding what fails rather than specifying the right answer in full at the start. The pattern is usually: generate or encounter variation, apply a negative test, eliminate failures, retain what survives, and repeat. Often a positive choice or optimization happens only after this pruning stage.
 
-<!-- **Contents:** [Biology](#biology) · [Computer science](#computer-science) · [Mathematics and statistics](#mathematics-and-statistics) · [Scientific method and epistemology](#scientific-method-and-epistemology) · [Psychology and decision-making](#psychology-and-decision-making) · [Medicine and public health](#medicine-and-public-health) · [Chemistry and agriculture](#chemistry-and-agriculture) · [Engineering and design](#engineering-and-design) · [Economics and risk](#economics-and-risk) · [Ethics, law and politics](#ethics-law-and-politics) · [Religion and philosophy](#religion-and-philosophy) · [Art and literature](#art-and-literature) · [Everyday life](#everyday-life) · [Related ideas and boundaries](#related-ideas-and-boundaries) · [Further reading](#further-reading) -->
+![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
 
 <!-- Editorial rule: one idea per paragraph, a bold descriptive title, one or two sentences specifying what is excluded and what emerges, and a useful reference where possible. Prefer named, independently developed mechanisms to loose analogies. Keep conjectures and boundary cases explicit; consolidate duplicates. Update the date and contents when editing. -->
 
