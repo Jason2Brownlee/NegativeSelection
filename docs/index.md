@@ -119,7 +119,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Premortem analysis.** Imagine a planned undertaking has already failed, generate explanations for the failure, and use them to eliminate avoidable weaknesses before proceeding. See Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem) (2007).
 
-**Twenty Questions.** Well-chosen questions exclude large classes of possible answers, making identification possible with few queries. Both yes and no answers can eliminate alternatives; information gain depends on how a question partitions the remaining possibilities, not on its grammatical polarity.
+**Twenty Questions.** Well-chosen questions exclude large classes of possible answers, making identification possible with few queries. Both yes and no answers can eliminate alternatives; information gain depends on how a question partitions the remaining possibilities, not on its grammatical polarity. See [Twenty Questions](https://en.wikipedia.org/wiki/Twenty_questions).
 
 ## Medicine and public health
 
