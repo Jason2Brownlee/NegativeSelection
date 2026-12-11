@@ -1,6 +1,226 @@
----
-title: Negative Selection
----
 # Negative Selection
 
-*coming soon*
+Negative selection is a way of discovering, choosing, or improving something by selectively eliminating, suppressing, or excluding what fails a test, violates a constraint, or contributes an unwanted property. Instead of specifying the desired outcome in full and constructing or selecting it directly, the method specifies what must go, allowing a solution, a viable set of alternatives, or an improved system to emerge from what remains. It can be deliberate or emergent, and can work alongside positive selection. The distinguishing feature is that exclusion does substantive work in reaching the outcome: mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
+
+A living collection of ideas, methods, and mechanisms from across science and the humanities that embody this principle, assembled as notes for a possible future monograph.
+
+*Last updated: 12 December 2026 · Jason Brownlee*
+
+**Contents:** [Biology](#biology) · [Computer science](#computer-science) · [Mathematics and statistics](#mathematics-and-statistics) · [Scientific method and epistemology](#scientific-method-and-epistemology) · [Psychology and decision-making](#psychology-and-decision-making) · [Medicine and public health](#medicine-and-public-health) · [Chemistry and agriculture](#chemistry-and-agriculture) · [Engineering and design](#engineering-and-design) · [Economics and risk](#economics-and-risk) · [Ethics, law and politics](#ethics-law-and-politics) · [Religion and philosophy](#religion-and-philosophy) · [Art and literature](#art-and-literature) · [Everyday life](#everyday-life) · [Related ideas and boundaries](#related-ideas-and-boundaries) · [Further reading](#further-reading)
+
+<!-- Editorial rule: one idea per paragraph, a bold descriptive title, one or two sentences specifying what is excluded and what emerges, and a useful reference where possible. Prefer named, independently developed mechanisms to loose analogies. Keep conjectures and boundary cases explicit; consolidate duplicates. Update the date and contents when editing. -->
+
+## Biology
+
+**Negative selection in the immune system.** Developing T cells that react too strongly to self-antigens are typically deleted in the thymus, helping produce a repertoire tolerant of the body's own tissues. Positive selection and other tolerance mechanisms complement this process. See [central tolerance](https://en.wikipedia.org/wiki/Central_tolerance) and [thymocyte selection](https://en.wikipedia.org/wiki/Thymocyte).
+
+**Purifying selection in evolution.** Deleterious genetic variants tend to leave fewer descendants, reducing their frequency in a population and preserving functional sequences without specifying an ideal organism. See [negative selection](https://en.wikipedia.org/wiki/Negative_selection_(natural_selection)).
+
+**Developmental sculpting by apoptosis.** Programmed cell death removes particular cells or tissues during development, for example the tissue between forming digits, allowing anatomical structures to emerge by subtraction. See [apoptosis](https://en.wikipedia.org/wiki/Apoptosis).
+
+**Synaptic pruning.** During neural development, some connections are selectively eliminated, refining circuits from an initially exuberant network. Activity and other biological signals influence which connections persist. See [synaptic pruning](https://en.wikipedia.org/wiki/Synaptic_pruning).
+
+**Counterselection in gene targeting.** Unwanted genetic integration events are selected against, enriching a population for correctly targeted cells when combined with positive selection. See Mansour, Thomas and Capecchi (1988), [gene targeting in embryonic stem cells](https://doi.org/10.1038/336348a0).
+
+**Negative selection in cell isolation.** Undesired cell types can be labelled and depleted from a mixed sample, leaving the target cells relatively untouched; useful when labelling the desired cells is undesirable or difficult. See [magnetic-activated cell sorting](https://en.wikipedia.org/wiki/Magnetic-activated_cell_sorting).
+
+**Counterselection in molecular evolution (SELEX).** When evolving aptamers from a library of sequences, removing molecules that bind to unwanted targets or the selection matrix improves the specificity of the remaining pool. See [In vitro selection of aptamers and their applications](https://www.nature.com/articles/s43586-023-00238-7) (2023).
+
+**Negative design of proteins.** Protein engineering can promote a particular fold or binding interaction by destabilizing competing conformations or unwanted interactions, rather than solely stabilizing the target state. See [Specificity versus stability in computational protein design](https://pmc.ncbi.nlm.nih.gov/articles/PMC1200299/) (2005).
+
+## Computer science
+
+**Negative selection algorithms (artificial immune systems).** Generate candidate detectors, reject those matching known normal data (self), and retain detectors capable of recognizing some departures from normality (non-self), without requiring examples of every possible anomaly. See Forrest et al. (1994), [Self-Nonself Discrimination in a Computer](https://doi.org/10.1109/RISP.1994.296580).
+
+**Candidate elimination and version spaces.** Concept learning can start with a space of possible hypotheses and discard those inconsistent with observed examples, maintaining the set still compatible with the data. See Mitchell (1977), [Version Spaces: A Candidate Elimination Approach to Rule Learning](https://ijcai.org/proceedings/1977/68).
+
+**Search by pruning.** Alpha–beta pruning and branch-and-bound avoid exploring branches that provably cannot affect or improve the solution, eliminating regions of a search space without examining every candidate. See [alpha–beta pruning](https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning) and [branch and bound](https://en.wikipedia.org/wiki/Branch_and_bound).
+
+**Constraint propagation and backtracking.** A constraint solver repeatedly removes impossible values from variable domains and abandons inconsistent partial assignments, narrowing the space of feasible solutions (as in Sudoku). See [constraint satisfaction problems](https://en.wikipedia.org/wiki/Constraint_satisfaction_problem).
+
+**Counterexample-guided inductive synthesis (CEGIS).** A synthesizer proposes a program and a verifier attempts to find an input for which it fails; each counterexample excludes a whole family of incorrect programs before the next proposal. See [Solar-Lezama's program synthesis lectures](https://people.csail.mit.edu/asolar/SynthesisCourse2020/Lecture10.htm).
+
+**Negative preferences in recommender systems.** Explicit dislikes, exclusions and critiques can eliminate unacceptable items before ranking the survivors, without requiring users to articulate a complete model of their tastes. See Cena, Console and Vernero (2023), [How to deal with negative preferences in recommender systems](https://doi.org/10.1007/s10844-022-00705-9).
+
+**Feature elimination and model pruning.** Remove predictors, tree branches, weights or other model components judged dispensable to obtain a smaller model, potentially improving generalization or efficiency. See [feature selection](https://en.wikipedia.org/wiki/Feature_selection) and [pruning](https://en.wikipedia.org/wiki/Pruning_(decision_trees)).
+
+**Delta debugging.** Automatically remove parts of a failure-inducing input while repeatedly checking that the failure persists, isolating a minimal reproducing case rather than guessing which part caused the problem. See Zeller and Hildebrandt (2002), [Simplifying and Isolating Failure-Inducing Input](https://doi.org/10.1109/32.988498).
+
+**Denylists and exclusion filters.** Permit a broad class of inputs or actions by default while excluding known undesirable categories, as in spam filtering and access control. This is useful when undesirable cases are easier to characterize than acceptable ones, but dangerous when novel threats are common. See [blocklist](https://en.wikipedia.org/wiki/Blacklist_(computing)).
+
+## Mathematics and statistics
+
+**Sieve of Eratosthenes.** Find primes up to a given limit by successively crossing out multiples of primes; the remaining integers greater than one are prime. See [Sieve of Eratosthenes](https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes).
+
+**Proof by contradiction.** Establish a proposition by assuming its negation and showing that this assumption is incompatible with the premises, eliminating the alternative rather than constructing a direct proof. See [proof by contradiction](https://en.wikipedia.org/wiki/Proof_by_contradiction).
+
+**Rejection sampling.** Draw samples from a convenient proposal distribution and accept or reject them using a rule designed to yield a desired distribution among the accepted samples. See [rejection sampling](https://en.wikipedia.org/wiki/Rejection_sampling).
+
+**Rejection of statistical hypotheses.** A statistical test can exclude a null hypothesis when the observed data are sufficiently incompatible with it under the test's assumptions, with a controlled false-rejection rate. Failure to reject is not evidence of truth by itself. See [statistical hypothesis testing](https://en.wikipedia.org/wiki/Statistical_hypothesis_test).
+
+**Sparse estimation and backward elimination.** Backward stepwise selection removes predictors from a larger model; LASSO can set coefficients exactly to zero through a penalty, yielding a sparse model. Neither guarantees identification of the true predictors. See [stepwise regression](https://en.wikipedia.org/wiki/Stepwise_regression) and [LASSO](https://en.wikipedia.org/wiki/Lasso_(statistics)).
+
+**Dominance elimination in game theory.** Iteratively discard strategies that are strictly worse than another available strategy regardless of opponents' choices, potentially identifying a solution without exhaustively comparing all strategy profiles. See [strategic dominance](https://en.wikipedia.org/wiki/Strategic_dominance).
+
+## Scientific method and epistemology
+
+**Falsificationism.** Karl Popper proposed that scientific knowledge advances through conjectures exposed to serious attempts at refutation; surviving theories are provisionally retained, not verified as true. See *The Logic of Scientific Discovery* (English edition, 1959) and *Conjectures and Refutations* (1963).
+
+**Strong inference and multiple working hypotheses.** Develop competing explanations, design experiments capable of ruling out alternatives, and repeat with the survivors rather than accumulating evidence for a favourite explanation. See T. C. Chamberlin, *The Method of Multiple Working Hypotheses* (1890), and John R. Platt (1964), [Strong Inference](https://courses.cs.duke.edu/fall04/cps296.2/science_platt.html).
+
+**Eliminative induction (Mill's methods).** Comparative observations and experiments can remove plausible causes from consideration when their presence or absence is inconsistent with the effect, subject to causal assumptions. See J. S. Mill, *A System of Logic* (1843), Book III, Chapter VIII, and [Mill's methods](https://en.wikipedia.org/wiki/Mill%27s_Methods).
+
+**Occam's razor.** Reject unnecessary explanatory assumptions when simpler accounts adequately explain the evidence; parsimony is a constraint on explanation, not proof that the simplest explanation is true. See [Occam's razor](https://en.wikipedia.org/wiki/Occam%27s_razor) and [minimum description length](https://en.wikipedia.org/wiki/Minimum_description_length).
+
+**Ablation and loss-of-function experiments.** Remove or disable components of a system and observe what changes, testing whether those components are necessary for a function (gene knockouts, experimental lesions, or ablation studies in AI). Repeated elimination can expose a minimal sufficient subsystem under the tested conditions. See [gene knockout](https://en.wikipedia.org/wiki/Gene_knockout).
+
+**Scientific exclusion limits.** Experiments in physics and astronomy can rule out regions of parameter space, such as combinations of particle mass and interaction strength incompatible with observations, progressively constraining possible models without identifying a unique one. See [CERN's searches for dark matter](https://home.cern/science/physics/dark-matter).
+
+**Evolutionary epistemology and error elimination.** An evolutionary view of knowledge treats candidate solutions as variations subjected to selective tests, with unsuccessful ones discarded and survivors retained for further development. See Popper, *Objective Knowledge* (1972), and Campbell (1960), [Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](https://pubmed.ncbi.nlm.nih.gov/13690223/).
+
+**Identification by elimination.** Dichotomous identification keys and forensic exclusion tests narrow candidate identities by ruling out those inconsistent with observed characteristics; a unique match is conclusive only relative to the alternatives and assumptions considered. See [identification keys](https://en.wikipedia.org/wiki/Identification_key).
+
+## Psychology and decision-making
+
+**Subtraction neglect (additive bias).** People can systematically overlook beneficial subtractive changes while searching for ways to improve objects, ideas or situations; making subtraction salient can help reveal otherwise neglected solutions. See Adams, Converse, Hales and Klotz (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Klotz, *Subtract* (2021).
+
+**Failure to seek disconfirmation.** People often test hypotheses using examples compatible with their current beliefs rather than seeking observations that distinguish rival hypotheses. Deliberately trying to rule out one's own conjectures is a corrective strategy. See Wason (1960), [On the Failure to Eliminate Hypotheses in a Conceptual Task](https://doi.org/10.1080/17470216008416717).
+
+**Elimination by aspects.** Amos Tversky modelled choice as successive selection of attributes and elimination of alternatives lacking those attributes, rather than a single overall comparison of every option. See Tversky, *Elimination by Aspects: A Theory of Choice* (1972) and [Choice by Elimination](https://www.sciencedirect.com/science/article/pii/0022249672900119) (1972).
+
+**Non-compensatory decision rules.** Screen alternatives using non-negotiable requirements or veto thresholds; an attractive score on one dimension cannot compensate for disqualification on another. A second stage can rank the feasible alternatives. See [decision rules](https://en.wikipedia.org/wiki/Decision_rule) and the conjunctive and disjunctive models of consumer choice.
+
+**Inversion.** Instead of asking how to achieve an outcome, ask how to guarantee its failure and remove the causes identified. Associated with Carl Gustav Jacob Jacobi's mathematical maxim and Charlie Munger's decision-making philosophy; see Munger, *Poor Charlie's Almanack* (2005).
+
+**Premortem analysis.** Imagine a planned undertaking has already failed, generate explanations for the failure, and use them to eliminate avoidable weaknesses before proceeding. See Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem) (2007).
+
+**Twenty Questions.** Well-chosen questions exclude large classes of possible answers, making identification possible with few queries. Both yes and no answers can eliminate alternatives; information gain depends on how a question partitions the remaining possibilities, not on its grammatical polarity.
+
+## Medicine and public health
+
+**Prevention by removing known hazards.** Eliminating exposure to established causes of disease, such as tobacco smoke, lead or asbestos, can improve population health without needing a complete theory of optimal health. See [primary prevention](https://en.wikipedia.org/wiki/Preventive_healthcare).
+
+**Deprescribing.** Clinicians review a patient's medicines and supervise the withdrawal or reduction of those whose burdens or harms outweigh their expected benefits, aiming for a safer treatment regimen. See [A systematic review of the emerging definition of deprescribing](https://pubmed.ncbi.nlm.nih.gov/27006985/) (2015).
+
+**De-implementation and avoidance of iatrogenic harm.** Remove ineffective or harmful clinical practices, including unnecessary tests and treatments, rather than adding interventions to counter their consequences. See [Choosing Wisely](https://www.choosingwisely.org/) and [iatrogenesis](https://en.wikipedia.org/wiki/Iatrogenesis).
+
+**Differential diagnosis and diagnosis of exclusion.** Systematically rule out candidate diseases using findings and tests until the remaining explanations are sufficiently plausible to guide care; some diagnoses specifically require exclusion of relevant alternatives. See [differential diagnosis](https://en.wikipedia.org/wiki/Differential_diagnosis).
+
+**Elimination and rechallenge.** Temporarily remove suspected triggers and observe whether symptoms change, then, where appropriate and safe, reintroduce them to test causal involvement. See [elimination diet](https://en.wikipedia.org/wiki/Elimination_diet); suspected serious allergies require clinical supervision.
+
+## Chemistry and agriculture
+
+**Purification by depletion.** Remove impurities or interfering substances from a mixture using selective extraction, filtration, adsorption or related separation techniques, leaving a purified fraction. See [chemical purification](https://en.wikipedia.org/wiki/List_of_purification_methods_in_chemistry).
+
+**Subtractive analysis in the laboratory.** Remove interfering species or mask their reactions so that the remaining signal can be attributed more specifically to the analyte of interest. See [masking agents](https://en.wikipedia.org/wiki/Masking_agent).
+
+**Selection against undesirable traits in breeding.** Exclude individuals with unwanted heritable characteristics from reproduction, changing the population without having to specify a complete ideal phenotype. See [selective breeding](https://en.wikipedia.org/wiki/Selective_breeding) and [culling](https://en.wikipedia.org/wiki/Culling).
+
+**Crop and forest thinning.** Selectively remove fruit, shoots or trees to redistribute limited light, water or nutrients to those remaining; under appropriate conditions, sacrificing quantity can improve quality or growth. See [thinning](https://en.wikipedia.org/wiki/Thinning).
+
+## Engineering and design
+
+**Designing out failure.** Failure modes and effects analysis (FMEA), fault tree analysis and related methods identify ways a system may fail, enabling designers to remove failure paths rather than simply optimize performance in normal conditions. See [FMEA](https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis) and [fault tree analysis](https://en.wikipedia.org/wiki/Fault_tree_analysis).
+
+**Inherently safer design.** Eliminate hazardous materials, conditions or process steps at their source where possible, rather than relying solely on additional protective equipment and controls. See Trevor Kletz’s work on [inherent safety](https://en.wikipedia.org/wiki/Inherent_safety).
+
+**Lean production and waste elimination.** The Toyota Production System seeks to identify and remove activities that consume resources without creating value (*muda*), alongside other improvements to flow and quality. See Taiichi Ohno, *Toyota Production System* (English edition, 1988).
+
+**Topology optimization.** Some structural design methods begin with a material-filled design domain and progressively remove inefficient material while maintaining required strength or stiffness, producing forms not necessarily anticipated by the designer. See [evolutionary structural optimization](https://en.wikipedia.org/wiki/Evolutionary_structural_optimization).
+
+**Design by subtraction.** Remove features, dependencies, controls or steps that do not contribute to the intended function, and test whether the simpler design works better. See Leidy Klotz, *Subtract: The Untapped Science of Less* (2021).
+
+**Reliability through stress screening.** Subject manufactured components to screening stresses intended to reveal latent defects, removing failures from the delivered population rather than improving every individual unit. See [environmental stress screening](https://en.wikipedia.org/wiki/Environmental_stress_screening).
+
+## Economics and risk
+
+**Via negativa (Taleb).** In complex, poorly understood and potentially fat-tailed domains, removing known sources of harm or fragility may be more dependable than adding interventions whose benefits and side effects are uncertain. See Nassim Nicholas Taleb, *Antifragile* (2012), particularly Book VI, and the wider *Incerto*.
+
+**Avoidance of ruin.** Exclude strategies that expose the decision-maker to unacceptable, irreversible loss (an absorbing barrier), even if their expected payoff is attractive. This matters especially in repeated, multiplicative processes where ensemble averages need not describe the experience of a single trajectory. See [risk of ruin](https://en.wikipedia.org/wiki/Risk_of_ruin) and Ole Peters, [The ergodicity problem in economics](https://doi.org/10.1038/s41567-019-0732-0) (2019).
+
+**Robust feasibility and safety constraints.** Rule out decisions that violate essential constraints across a specified range of plausible conditions, then optimize among the robustly feasible alternatives rather than betting everything on a point forecast. See [robust optimization](https://en.wikipedia.org/wiki/Robust_optimization).
+
+**Margin of safety.** Reject investments that fail to offer a sufficient cushion against estimation error and adverse conditions rather than relying on precise forecasts of future value. See Benjamin Graham, *The Intelligent Investor* (1949), chapter 20.
+
+**Competitive exit and creative destruction.** Firms and technologies can disappear when they cannot sustain themselves under prevailing conditions, allowing resources to be reallocated; innovation also creates new alternatives. Survival is not necessarily evidence of social value or efficiency. See Joseph Schumpeter, *Capitalism, Socialism and Democracy* (1942), and Armen Alchian, *Uncertainty, Evolution, and Economic Theory* (1950).
+
+**Skin in the game.** Taleb argues that exposing decision-makers to the consequences of their actions makes it harder for repeatedly harmful practices and decisions to persist; the feedback must actually remove or correct failures. See *Skin in the Game* (2018).
+
+**Antifragility through selection.** A population or system can improve under bounded stress when failures eliminate vulnerable elements while leaving the larger system intact and capable of learning. Removing fragility alone yields no guarantee of antifragility (improvement from variability). See Taleb, *Antifragile* (2012).
+
+**Lindy effect and survival over time.** Long-lived non-perishable ideas, practices or technologies may have survived repeated tests that eliminated alternatives, suggesting durability under some conditions. Longevity can also reflect inertia, power or luck; the Lindy effect is a possible signature of selection, not the selection mechanism itself. See Taleb, *Antifragile* (2012).
+
+## Ethics, law and politics
+
+**Negative utilitarianism and suffering reduction.** Give priority to preventing or eliminating suffering rather than maximizing aggregate happiness; a good society is approached by addressing identifiable harms. See Popper, *The Open Society and Its Enemies* (1945), Vol. I, and [negative utilitarianism](https://en.wikipedia.org/wiki/Negative_utilitarianism).
+
+**Negative liberty.** Freedom in Isaiah Berlin's negative sense is the domain in which a person is not obstructed by others; removing coercive constraints expands that domain without specifying what the individual should do with it. See Berlin, *Two Concepts of Liberty* (1958).
+
+**Prohibitory rules and negative-list regulation.** Specify forbidden conduct or transactions and leave the remaining space open to individual choice, rather than enumerate everything permitted; constitutional prohibitions on state interference and negative-list trade agreements illustrate the approach. See [negative rights](https://en.wikipedia.org/wiki/Negative_and_positive_rights).
+
+**Institutional error correction.** Popper's account of democratic institutions emphasizes the ability to remove bad rulers peacefully and correct harmful policies rather than the ability to identify ideal rulers in advance. See *The Open Society and Its Enemies* (1945), Vol. I, chapter 7.
+
+## Religion and philosophy
+
+**Apophatic theology (via negativa).** Approach the divine by denying inadequate attributes and finite descriptions instead of asserting a positive account that may misrepresent the subject. See Pseudo-Dionysius, *Mystical Theology*, and Maimonides, *The Guide for the Perplexed*, Part I.
+
+**Neti neti (not this, not this).** In the Upanishadic and Advaita Vedanta traditions, negate identification with finite objects and attributes to approach what cannot adequately be captured by such descriptions. See *Brihadaranyaka Upanishad* 2.3.6 and [neti neti](https://en.wikipedia.org/wiki/Neti_neti).
+
+**Socratic elenchus.** Test a person's professed beliefs through questioning until inconsistencies are exposed and untenable claims can be abandoned; the inquiry may end in acknowledged ignorance rather than a positive doctrine. See Plato's *Euthyphro* and [Socratic method](https://en.wikipedia.org/wiki/Socratic_method).
+
+**Buddhist liberation by relinquishment.** In the Four Noble Truths, the cessation of suffering is associated with extinguishing craving; the practice involves relinquishing the causes of suffering, alongside the cultivation of the path. See [Four Noble Truths](https://en.wikipedia.org/wiki/Four_Noble_Truths).
+
+**Epicurean tranquility.** Distinguish natural and necessary desires from unnecessary ones and relinquish desires that generate disturbance, seeking freedom from pain (*aponia*) and mental distress (*ataraxia*). See Epicurus, *Letter to Menoeceus*.
+
+**Schopenhauer on happiness.** Schopenhauer regarded satisfaction as the cessation of a want or pain, suggesting that wise conduct aims at avoiding suffering rather than pursuing pleasure: a philosophical thesis, not an established psychological law. See *Counsels and Maxims* (1851), [section 1](https://www.gutenberg.org/files/10715/10715-h/10715-h.htm).
+
+## Art and literature
+
+**Sculpture by removal (*per via di levare*).** In carving, form is produced by taking material away from a block, guided by a judgment of what does not belong in the emerging figure, rather than assembling it from parts. See Michelangelo's letter to Benedetto Varchi (1547).
+
+**Editing and the art of omission.** Remove words, scenes and explanations that do not serve the work; Hemingway's iceberg theory goes further, holding that meaningful material may be deliberately omitted while still informing what remains. See Hemingway, *Death in the Afternoon* (1932).
+
+**Perfection through subtraction.** Antoine de Saint-Exupéry describes design attaining perfection when there is no longer anything to remove. See *Wind, Sand and Stars* (1939), translated by Lewis Galantière.
+
+**The detective's method.** Sherlock Holmes expresses the logic of exhaustive elimination: "when you have eliminated the impossible, whatever remains, however improbable, must be the truth" (*The Sign of the Four*, 1890, Arthur Conan Doyle). The inference depends on correctly excluding alternatives and having considered all relevant possibilities.
+
+## Everyday life
+
+**Choice by exclusion.** Decide where to eat, which house to inspect, or which film to watch by first excluding deal-breakers (allergens, budget, location, genre) and then choosing according to taste among the survivors.
+
+**Productivity through subtraction.** Identify commitments, meetings, tools and interruptions that create more burden than value and remove them, allowing existing priorities to receive more time and attention.
+
+**Learning by eliminating errors.** Find recurring mistakes through practice and feedback, then systematically correct them rather than merely accumulating additional techniques or information; see [deliberate practice](https://en.wikipedia.org/wiki/Practice_(learning_method)).
+
+**Reducing destructive relationship patterns.** Identify and interrupt patterns of criticism, contempt, defensiveness and stonewalling rather than assuming additional positive experiences will compensate for them. See John Gottman and Nan Silver, *The Seven Principles for Making Marriage Work* (1999).
+
+**Clarification and reduction in cooking.** Remove suspended impurities from a stock or excess water from a sauce to produce clarity or concentration. These are elementary physical forms of improvement through targeted subtraction, not claims about taste being universally improved by less.
+
+## Related ideas and boundaries
+
+Not every negative, subtractive or selective process belongs here. These are useful neighbours, limiting cases, or things that are easily confused with the principle:
+
+- **Negative evidence and inference from residues (science):** Mill's method of residues, Neptune's discovery, missing transverse momentum, residual analysis and archaeological postholes reveal information through discrepancies or absence. Subtracting a known contribution is not necessarily eliminating a candidate or an unwanted component; it qualifies when the discrepancy is used to rule out explanations.
+- **Minimax, regret minimization and the Kelly criterion (decision theory):** optimizing a loss, regret or expected log growth is still optimization. The negative-selection aspect is a separate operation that excludes unacceptable outcomes or strategies, not a change in the sign of an objective.
+- **Negative sampling, contrastive learning and dropout (machine learning):** negative training examples and random masking are not in themselves selective elimination of undesirable candidates. Ridge regularization shrinks coefficients but does not generally remove them.
+- **Negative feedback and requisite variety (control theory):** suppressing deviations or counteracting disturbances can stabilize a system, but feedback is not necessarily selection; Ashby's law concerns the variety required of a regulator.
+- **Positive selection (biology and optimization):** retaining the best by a positive score can be mathematically equivalent to discarding the worst. The distinction of interest is whether rejection criteria or a selective removal mechanism do useful work without first fully specifying the preferred outcome.
+- **Negative space, negative staining and subtractive manufacturing (art, microscopy, manufacturing):** contrast, absence and removal of material are related, but do not necessarily entail judging what is dispensable. They qualify where targeted elimination is itself the method of arriving at a design or result.
+- **Markedness and default rules (linguistics):** unmarked forms and the Elsewhere Condition describe contrasts or ordering among rules; default-by-exclusion is relevant, but a general theory of grammar as negative selection would require more evidence.
+- **Minimalism, fasting, non-intervention and sleep (lifestyle and biology):** having less or doing nothing is not enough. A selective criterion and a plausible link to the desired result are needed; proposed mechanisms such as sleep-dependent synaptic downscaling require care.
+- **Survivorship bias, the ludic fallacy, fat tails, optionality and the barbell strategy (risk):** important contexts, warnings or consequences in Taleb's work, not necessarily distinct mechanisms of negative selection. Surviving a filter does not establish universal fitness, truth or value.
+
+The principle is not that less is always better. It is most promising when the space of possible solutions is large, unwanted properties are easier to recognize than desirable outcomes are to specify, and elimination is reliable or reversible. In nonlinear or high-stakes systems, removal can itself cause unforeseen harms. A poor filter eliminates good alternatives, a weak filter preserves bad ones, and an empty set of survivors is not a solution. Often the useful pattern is **generate variation → test against constraints → eliminate failures → choose, refine or generate again**. A method for narrowing possibilities need not also be a method for generating them.
+
+## Further reading
+
+A small set of works that connect the principle across domains, rather than an exhaustive bibliography:
+
+- Leidy Klotz, [*Subtract: The Untapped Science of Less*](https://us.macmillan.com/books/9781250249876/subtract/) (2021). The psychology and design practice of improving by subtraction.
+- Nassim Nicholas Taleb, *Antifragile: Things That Gain from Disorder* (2012), Book VI, and the wider *Incerto* (*Fooled by Randomness*, *The Black Swan*, *Antifragile*, *Skin in the Game*). Via negativa, error removal, fragility and survival under uncertainty.
+- Karl Popper, *Conjectures and Refutations: The Growth of Scientific Knowledge* (1963) and *Objective Knowledge: An Evolutionary Approach* (1972). Knowledge as conjecture and error elimination.
+- Donald T. Campbell, [*Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes*](https://pubmed.ncbi.nlm.nih.gov/13690223/) (1960). A general selectionist account of creativity and knowledge acquisition.
+
+---
+
+Know of another idea, mechanism, method, quotation or reference that belongs here? Please email [Jason Brownlee](mailto:jason.brownlee05@gmail.com?subject=Negative%20Selection) with **Negative Selection** in the subject line. Suggestions and corrections are welcome.
