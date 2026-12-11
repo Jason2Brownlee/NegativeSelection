@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Negative selection process</title>
+  <desc id="desc">A minimal five-step diagram showing the common pattern in negative selection: generate variety, apply negative tests, eliminate failures, retain survivors, and repeat. An optional note indicates that positive optimization can occur after pruning.</desc>
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .box { fill: #f8f9fb; stroke: #1f2937; stroke-width: 2; rx: 16; ry: 16; }
+      .arrow { stroke: #1f2937; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .label { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 26px; font-weight: 700; fill: #111827; }
+      .small { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 18px; fill: #374151; }
+      .title { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 32px; font-weight: 700; fill: #111827; }
+      .note { font-family: Inter, Arial, Helvetica, sans-serif; font-size: 18px; fill: #4b5563; }
+      .accent { fill: #ffffff; stroke: #1f2937; stroke-width: 2; rx: 14; ry: 14; }
+      .dashed { stroke-dasharray: 7 7; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1f2937" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="330" />
+
+  <text class="title" x="40" y="48">The common pattern in negative selection</text>
+  <text class="small" x="40" y="78">Discover, choose, or improve by excluding what fails, rather than specifying the right answer in full at the start.</text>
+
+  <rect class="box" x="40" y="120" width="180" height="90" />
+  <text class="label" x="130" y="157" text-anchor="middle">1. Generate</text>
+  <text class="small" x="130" y="183" text-anchor="middle">variation or candidates</text>
+
+  <path class="arrow" d="M220 165 L278 165" marker-end="url(#arrowhead)" />
+
+  <rect class="box" x="290" y="120" width="180" height="90" />
+  <text class="label" x="380" y="157" text-anchor="middle">2. Test</text>
+  <text class="small" x="380" y="183" text-anchor="middle">against a negative criterion</text>
+
+  <path class="arrow" d="M470 165 L528 165" marker-end="url(#arrowhead)" />
+
+  <rect class="box" x="540" y="120" width="180" height="90" />
+  <text class="label" x="630" y="157" text-anchor="middle">3. Eliminate</text>
+  <text class="small" x="630" y="183" text-anchor="middle">failures, harms, mismatches</text>
+
+  <path class="arrow" d="M720 165 L778 165" marker-end="url(#arrowhead)" />
+
+  <rect class="box" x="790" y="120" width="180" height="90" />
+  <text class="label" x="880" y="157" text-anchor="middle">4. Retain</text>
+  <text class="small" x="880" y="183" text-anchor="middle">what survives</text>
+
+  <path class="arrow" d="M970 165 L1028 165" marker-end="url(#arrowhead)" />
+
+  <rect class="box" x="1040" y="120" width="120" height="90" />
+  <text class="label" x="1100" y="157" text-anchor="middle">5. Repeat</text>
+  <text class="small" x="1100" y="183" text-anchor="middle">or stop</text>
+
+  <path class="arrow dashed" d="M1100 212 C1100 260, 880 275, 630 275 C380 275, 130 260, 130 220" marker-end="url(#arrowhead)" />
+  <text class="note" x="615" y="305" text-anchor="middle">Iteration may continue until the surviving set is good enough, stable enough, or small enough.</text>
+
+  <rect class="accent" x="405" y="235" width="390" height="28" />
+  <text class="note" x="600" y="254" text-anchor="middle">Optional second stage: positively choose or optimize within the surviving set.</text>
+</svg>
