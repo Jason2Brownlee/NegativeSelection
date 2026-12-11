@@ -1,10 +1,14 @@
+---
+title: Negative Selection
+---
 # Negative Selection
 
-Negative selection is a way of discovering, choosing, or improving something by selectively eliminating, suppressing, or excluding what fails a test, violates a constraint, or contributes an unwanted property. Instead of specifying the desired outcome in full and constructing or selecting it directly, the method specifies what must go, allowing a solution, a viable set of alternatives, or an improved system to emerge from what remains. It can be deliberate or emergent, and can work alongside positive selection. The distinguishing feature is that exclusion does substantive work in reaching the outcome: mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
+This document is a living collection of ideas, methods, and mechanisms from across science and the humanities that embody the *Negative Selection* principle, assembled as notes for a possible future monograph.
 
-A living collection of ideas, methods, and mechanisms from across science and the humanities that embody this principle, assembled as notes for a possible future monograph.
+> **Negative selection** is a way of discovering, choosing, or improving something by selectively eliminating, suppressing, or excluding what fails a test, violates a constraint, or contributes an unwanted property. Instead of specifying the desired outcome in full and constructing or selecting it directly, the method specifies what must go, allowing a solution, a viable set of alternatives, or an improved system to emerge from what remains. It can be deliberate or emergent, and can work alongside positive selection. The distinguishing feature is that exclusion does substantive work in reaching the outcome: mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
 
 *Last updated: 12 December 2026 · Jason Brownlee*
+
 
 **Contents:** [Biology](#biology) · [Computer science](#computer-science) · [Mathematics and statistics](#mathematics-and-statistics) · [Scientific method and epistemology](#scientific-method-and-epistemology) · [Psychology and decision-making](#psychology-and-decision-making) · [Medicine and public health](#medicine-and-public-health) · [Chemistry and agriculture](#chemistry-and-agriculture) · [Engineering and design](#engineering-and-design) · [Economics and risk](#economics-and-risk) · [Ethics, law and politics](#ethics-law-and-politics) · [Religion and philosophy](#religion-and-philosophy) · [Art and literature](#art-and-literature) · [Everyday life](#everyday-life) · [Related ideas and boundaries](#related-ideas-and-boundaries) · [Further reading](#further-reading)
 
