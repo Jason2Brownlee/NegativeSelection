@@ -89,11 +89,11 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ## Scientific method and epistemology
 
-**Falsificationism.** Karl Popper proposed that scientific knowledge advances through conjectures exposed to serious attempts at refutation; surviving theories are provisionally retained, not verified as true. See *The Logic of Scientific Discovery* (English edition, 1959) and *Conjectures and Refutations* (1963).
+**Falsificationism.** Karl Popper proposed that scientific knowledge advances through conjectures exposed to serious attempts at refutation; surviving theories are provisionally retained, not verified as true. See [*The Logic of Scientific Discovery*](https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery) (English edition, 1959) and [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963).
 
-**Strong inference and multiple working hypotheses.** Develop competing explanations, design experiments capable of ruling out alternatives, and repeat with the survivors rather than accumulating evidence for a favourite explanation. See T. C. Chamberlin, *The Method of Multiple Working Hypotheses* (1890), and John R. Platt (1964), [Strong Inference](https://courses.cs.duke.edu/fall04/cps296.2/science_platt.html).
+**Strong inference and multiple working hypotheses.** Develop competing explanations, design experiments capable of ruling out alternatives, and repeat with the survivors rather than accumulating evidence for a favourite explanation. See T. C. Chamberlin, [*The Method of Multiple Working Hypotheses*](https://doi.org/10.1126/science.ns-15.366.92) (1890), and John R. Platt (1964), [Strong Inference](https://courses.cs.duke.edu/fall04/cps296.2/science_platt.html).
 
-**Eliminative induction (Mill's methods).** Comparative observations and experiments can remove plausible causes from consideration when their presence or absence is inconsistent with the effect, subject to causal assumptions. See J. S. Mill, *A System of Logic* (1843), Book III, Chapter VIII, and [Mill's methods](https://en.wikipedia.org/wiki/Mill%27s_Methods).
+**Eliminative induction (Mill's methods).** Comparative observations and experiments can remove plausible causes from consideration when their presence or absence is inconsistent with the effect, subject to causal assumptions. See J. S. Mill, [*A System of Logic*](https://en.wikipedia.org/wiki/A_System_of_Logic) (1843), Book III, Chapter VIII, and [Mill's methods](https://en.wikipedia.org/wiki/Mill%27s_Methods).
 
 **Occam's razor.** Reject unnecessary explanatory assumptions when simpler accounts adequately explain the evidence; parsimony is a constraint on explanation, not proof that the simplest explanation is true. See [Occam's razor](https://en.wikipedia.org/wiki/Occam%27s_razor) and [minimum description length](https://en.wikipedia.org/wiki/Minimum_description_length).
 
@@ -101,21 +101,21 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Scientific exclusion limits.** Experiments in physics and astronomy can rule out regions of parameter space, such as combinations of particle mass and interaction strength incompatible with observations, progressively constraining possible models without identifying a unique one. See [CERN's searches for dark matter](https://home.cern/science/physics/dark-matter).
 
-**Evolutionary epistemology and error elimination.** An evolutionary view of knowledge treats candidate solutions as variations subjected to selective tests, with unsuccessful ones discarded and survivors retained for further development. See Popper, *Objective Knowledge* (1972), and Campbell (1960), [Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](https://pubmed.ncbi.nlm.nih.gov/13690223/).
+**Evolutionary epistemology and error elimination.** An evolutionary view of knowledge treats candidate solutions as variations subjected to selective tests, with unsuccessful ones discarded and survivors retained for further development. See Popper, [*Objective Knowledge*](https://www.routledge.com/Objective-Knowledge-An-Evolutionary-Approach/Popper/p/book/9781041139225) (1972), and Campbell (1960), [Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](https://pubmed.ncbi.nlm.nih.gov/13690223/).
 
 **Identification by elimination.** Dichotomous identification keys and forensic exclusion tests narrow candidate identities by ruling out those inconsistent with observed characteristics; a unique match is conclusive only relative to the alternatives and assumptions considered. See [identification keys](https://en.wikipedia.org/wiki/Identification_key).
 
 ## Psychology and decision-making
 
-**Subtraction neglect (additive bias).** People can systematically overlook beneficial subtractive changes while searching for ways to improve objects, ideas or situations; making subtraction salient can help reveal otherwise neglected solutions. See Adams, Converse, Hales and Klotz (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Klotz, *Subtract* (2021).
+**Subtraction neglect (additive bias).** People can systematically overlook beneficial subtractive changes while searching for ways to improve objects, ideas or situations; making subtraction salient can help reveal otherwise neglected solutions. See Adams, Converse, Hales and Klotz (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
 
 **Failure to seek disconfirmation.** People often test hypotheses using examples compatible with their current beliefs rather than seeking observations that distinguish rival hypotheses. Deliberately trying to rule out one's own conjectures is a corrective strategy. See Wason (1960), [On the Failure to Eliminate Hypotheses in a Conceptual Task](https://doi.org/10.1080/17470216008416717).
 
-**Elimination by aspects.** Amos Tversky modelled choice as successive selection of attributes and elimination of alternatives lacking those attributes, rather than a single overall comparison of every option. See Tversky, *Elimination by Aspects: A Theory of Choice* (1972) and [Choice by Elimination](https://www.sciencedirect.com/science/article/pii/0022249672900119) (1972).
+**Elimination by aspects.** Amos Tversky modelled choice as successive selection of attributes and elimination of alternatives lacking those attributes, rather than a single overall comparison of every option. See Tversky, [*Elimination by Aspects: A Theory of Choice*](https://doi.org/10.1037/h0032955) (1972) and [Choice by Elimination](https://www.sciencedirect.com/science/article/pii/0022249672900119) (1972).
 
-**Non-compensatory decision rules.** Screen alternatives using non-negotiable requirements or veto thresholds; an attractive score on one dimension cannot compensate for disqualification on another. A second stage can rank the feasible alternatives. See [decision rules](https://en.wikipedia.org/wiki/Decision_rule) and the conjunctive and disjunctive models of consumer choice.
+**Non-compensatory decision rules.** Screen alternatives using non-negotiable requirements or veto thresholds; an attractive score on one dimension cannot compensate for disqualification on another. A second stage can rank the feasible alternatives. See [decision rules](https://en.wikipedia.org/wiki/Decision_rule) and the [conjunctive and disjunctive models of consumer choice](https://doi.org/10.1287/mksc.1030.0032).
 
-**Inversion.** Instead of asking how to achieve an outcome, ask how to guarantee its failure and remove the causes identified. Associated with Carl Gustav Jacob Jacobi's mathematical maxim and Charlie Munger's decision-making philosophy; see Munger, *Poor Charlie's Almanack* (2005).
+**Inversion.** Instead of asking how to achieve an outcome, ask how to guarantee its failure and remove the causes identified. Associated with Carl Gustav Jacob Jacobi's mathematical maxim and Charlie Munger's decision-making philosophy; see Munger, [*Poor Charlie's Almanack*](https://en.wikipedia.org/wiki/Poor_Charlie%27s_Almanack) (2005).
 
 **Premortem analysis.** Imagine a planned undertaking has already failed, generate explanations for the failure, and use them to eliminate avoidable weaknesses before proceeding. See Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem) (2007).
 
@@ -149,65 +149,65 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Inherently safer design.** Eliminate hazardous materials, conditions or process steps at their source where possible, rather than relying solely on additional protective equipment and controls. See Trevor Kletz’s work on [inherent safety](https://en.wikipedia.org/wiki/Inherent_safety).
 
-**Lean production and waste elimination.** The Toyota Production System seeks to identify and remove activities that consume resources without creating value (*muda*), alongside other improvements to flow and quality. See Taiichi Ohno, *Toyota Production System* (English edition, 1988).
+**Lean production and waste elimination.** The Toyota Production System seeks to identify and remove activities that consume resources without creating value (*muda*), alongside other improvements to flow and quality. See Taiichi Ohno, [*Toyota Production System*](https://www.routledge.com/x/x/p/book/9780915299140) (English edition, 1988).
 
 **Topology optimization.** Some structural design methods begin with a material-filled design domain and progressively remove inefficient material while maintaining required strength or stiffness, producing forms not necessarily anticipated by the designer. See [evolutionary structural optimization](https://en.wikipedia.org/wiki/Evolutionary_structural_optimization).
 
-**Design by subtraction.** Remove features, dependencies, controls or steps that do not contribute to the intended function, and test whether the simpler design works better. See Leidy Klotz, *Subtract: The Untapped Science of Less* (2021).
+**Design by subtraction.** Remove features, dependencies, controls or steps that do not contribute to the intended function, and test whether the simpler design works better. See Leidy Klotz, [*Subtract: The Untapped Science of Less*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
 
 **Reliability through stress screening.** Subject manufactured components to screening stresses intended to reveal latent defects, removing failures from the delivered population rather than improving every individual unit. See [environmental stress screening](https://en.wikipedia.org/wiki/Environmental_stress_screening).
 
 ## Economics and risk
 
-**Via negativa (Taleb).** In complex, poorly understood and potentially fat-tailed domains, removing known sources of harm or fragility may be more dependable than adding interventions whose benefits and side effects are uncertain. See Nassim Nicholas Taleb, *Antifragile* (2012), particularly Book VI, and the wider *Incerto*.
+**Via negativa (Taleb).** In complex, poorly understood and potentially fat-tailed domains, removing known sources of harm or fragility may be more dependable than adding interventions whose benefits and side effects are uncertain. See Nassim Nicholas Taleb, [*Antifragile*](https://en.wikipedia.org/wiki/Antifragile_(book)) (2012), particularly Book VI, and the wider [*Incerto*](https://www.penguinrandomhouse.com/series/INO/incerto/).
 
 **Avoidance of ruin.** Exclude strategies that expose the decision-maker to unacceptable, irreversible loss (an absorbing barrier), even if their expected payoff is attractive. This matters especially in repeated, multiplicative processes where ensemble averages need not describe the experience of a single trajectory. See [risk of ruin](https://en.wikipedia.org/wiki/Risk_of_ruin) and Ole Peters, [The ergodicity problem in economics](https://doi.org/10.1038/s41567-019-0732-0) (2019).
 
 **Robust feasibility and safety constraints.** Rule out decisions that violate essential constraints across a specified range of plausible conditions, then optimize among the robustly feasible alternatives rather than betting everything on a point forecast. See [robust optimization](https://en.wikipedia.org/wiki/Robust_optimization).
 
-**Margin of safety.** Reject investments that fail to offer a sufficient cushion against estimation error and adverse conditions rather than relying on precise forecasts of future value. See Benjamin Graham, *The Intelligent Investor* (1949), chapter 20.
+**Margin of safety.** Reject investments that fail to offer a sufficient cushion against estimation error and adverse conditions rather than relying on precise forecasts of future value. See Benjamin Graham, [*The Intelligent Investor*](https://en.wikipedia.org/wiki/The_Intelligent_Investor) (1949), chapter 20.
 
-**Competitive exit and creative destruction.** Firms and technologies can disappear when they cannot sustain themselves under prevailing conditions, allowing resources to be reallocated; innovation also creates new alternatives. Survival is not necessarily evidence of social value or efficiency. See Joseph Schumpeter, *Capitalism, Socialism and Democracy* (1942), and Armen Alchian, *Uncertainty, Evolution, and Economic Theory* (1950).
+**Competitive exit and creative destruction.** Firms and technologies can disappear when they cannot sustain themselves under prevailing conditions, allowing resources to be reallocated; innovation also creates new alternatives. Survival is not necessarily evidence of social value or efficiency. See Joseph Schumpeter, [*Capitalism, Socialism and Democracy*](https://en.wikipedia.org/wiki/Capitalism,_Socialism_and_Democracy) (1942), and Armen Alchian, [*Uncertainty, Evolution, and Economic Theory*](https://en.wikipedia.org/wiki/Uncertainty%2C_Evolution%2C_and_Economic_Theory) (1950).
 
-**Skin in the game.** Taleb argues that exposing decision-makers to the consequences of their actions makes it harder for repeatedly harmful practices and decisions to persist; the feedback must actually remove or correct failures. See *Skin in the Game* (2018).
+**Skin in the game.** Taleb argues that exposing decision-makers to the consequences of their actions makes it harder for repeatedly harmful practices and decisions to persist; the feedback must actually remove or correct failures. See [*Skin in the Game*](https://en.wikipedia.org/wiki/Skin_in_the_Game_(book)) (2018).
 
-**Antifragility through selection.** A population or system can improve under bounded stress when failures eliminate vulnerable elements while leaving the larger system intact and capable of learning. Removing fragility alone yields no guarantee of antifragility (improvement from variability). See Taleb, *Antifragile* (2012).
+**Antifragility through selection.** A population or system can improve under bounded stress when failures eliminate vulnerable elements while leaving the larger system intact and capable of learning. Removing fragility alone yields no guarantee of antifragility (improvement from variability). See Taleb, [*Antifragile*](https://en.wikipedia.org/wiki/Antifragile_(book)) (2012).
 
-**Lindy effect and survival over time.** Long-lived non-perishable ideas, practices or technologies may have survived repeated tests that eliminated alternatives, suggesting durability under some conditions. Longevity can also reflect inertia, power or luck; the Lindy effect is a possible signature of selection, not the selection mechanism itself. See Taleb, *Antifragile* (2012).
+**Lindy effect and survival over time.** Long-lived non-perishable ideas, practices or technologies may have survived repeated tests that eliminated alternatives, suggesting durability under some conditions. Longevity can also reflect inertia, power or luck; the Lindy effect is a possible signature of selection, not the selection mechanism itself. See Taleb, [*Antifragile*](https://en.wikipedia.org/wiki/Antifragile_(book)) (2012).
 
 ## Ethics, law and politics
 
-**Negative utilitarianism and suffering reduction.** Give priority to preventing or eliminating suffering rather than maximizing aggregate happiness; a good society is approached by addressing identifiable harms. See Popper, *The Open Society and Its Enemies* (1945), Vol. I, and [negative utilitarianism](https://en.wikipedia.org/wiki/Negative_utilitarianism).
+**Negative utilitarianism and suffering reduction.** Give priority to preventing or eliminating suffering rather than maximizing aggregate happiness; a good society is approached by addressing identifiable harms. See Popper, [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies) (1945), Vol. I, and [negative utilitarianism](https://en.wikipedia.org/wiki/Negative_utilitarianism).
 
-**Negative liberty.** Freedom in Isaiah Berlin's negative sense is the domain in which a person is not obstructed by others; removing coercive constraints expands that domain without specifying what the individual should do with it. See Berlin, *Two Concepts of Liberty* (1958).
+**Negative liberty.** Freedom in Isaiah Berlin's negative sense is the domain in which a person is not obstructed by others; removing coercive constraints expands that domain without specifying what the individual should do with it. See Berlin, [*Two Concepts of Liberty*](https://en.wikipedia.org/wiki/Two_Concepts_of_Liberty) (1958).
 
 **Prohibitory rules and negative-list regulation.** Specify forbidden conduct or transactions and leave the remaining space open to individual choice, rather than enumerate everything permitted; constitutional prohibitions on state interference and negative-list trade agreements illustrate the approach. See [negative rights](https://en.wikipedia.org/wiki/Negative_and_positive_rights).
 
-**Institutional error correction.** Popper's account of democratic institutions emphasizes the ability to remove bad rulers peacefully and correct harmful policies rather than the ability to identify ideal rulers in advance. See *The Open Society and Its Enemies* (1945), Vol. I, chapter 7.
+**Institutional error correction.** Popper's account of democratic institutions emphasizes the ability to remove bad rulers peacefully and correct harmful policies rather than the ability to identify ideal rulers in advance. See [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies) (1945), Vol. I, chapter 7.
 
 ## Religion and philosophy
 
-**Apophatic theology (via negativa).** Approach the divine by denying inadequate attributes and finite descriptions instead of asserting a positive account that may misrepresent the subject. See Pseudo-Dionysius, *Mystical Theology*, and Maimonides, *The Guide for the Perplexed*, Part I.
+**Apophatic theology (via negativa).** Approach the divine by denying inadequate attributes and finite descriptions instead of asserting a positive account that may misrepresent the subject. See Pseudo-Dionysius, [*Mystical Theology*](https://en.wikisource.org/wiki/The_Works_of_Dionysius_the_Areopagite/Mystic_Theology), and Maimonides, [*The Guide for the Perplexed*](https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed), Part I.
 
-**Neti neti (not this, not this).** In the Upanishadic and Advaita Vedanta traditions, negate identification with finite objects and attributes to approach what cannot adequately be captured by such descriptions. See *Brihadaranyaka Upanishad* 2.3.6 and [neti neti](https://en.wikipedia.org/wiki/Neti_neti).
+**Neti neti (not this, not this).** In the Upanishadic and Advaita Vedanta traditions, negate identification with finite objects and attributes to approach what cannot adequately be captured by such descriptions. See [*Brihadaranyaka Upanishad*](https://en.wikipedia.org/wiki/Brihadaranyaka_Upanishad) 2.3.6 and [neti neti](https://en.wikipedia.org/wiki/Neti_neti).
 
-**Socratic elenchus.** Test a person's professed beliefs through questioning until inconsistencies are exposed and untenable claims can be abandoned; the inquiry may end in acknowledged ignorance rather than a positive doctrine. See Plato's *Euthyphro* and [Socratic method](https://en.wikipedia.org/wiki/Socratic_method).
+**Socratic elenchus.** Test a person's professed beliefs through questioning until inconsistencies are exposed and untenable claims can be abandoned; the inquiry may end in acknowledged ignorance rather than a positive doctrine. See Plato's [*Euthyphro*](https://en.wikipedia.org/wiki/Euthyphro) and [Socratic method](https://en.wikipedia.org/wiki/Socratic_method).
 
 **Buddhist liberation by relinquishment.** In the Four Noble Truths, the cessation of suffering is associated with extinguishing craving; the practice involves relinquishing the causes of suffering, alongside the cultivation of the path. See [Four Noble Truths](https://en.wikipedia.org/wiki/Four_Noble_Truths).
 
-**Epicurean tranquility.** Distinguish natural and necessary desires from unnecessary ones and relinquish desires that generate disturbance, seeking freedom from pain (*aponia*) and mental distress (*ataraxia*). See Epicurus, *Letter to Menoeceus*.
+**Epicurean tranquility.** Distinguish natural and necessary desires from unnecessary ones and relinquish desires that generate disturbance, seeking freedom from pain (*aponia*) and mental distress (*ataraxia*). See Epicurus, [*Letter to Menoeceus*](https://en.wikisource.org/wiki/Letter_to_Menoeceus).
 
 **Schopenhauer on happiness.** Schopenhauer regarded satisfaction as the cessation of a want or pain, suggesting that wise conduct aims at avoiding suffering rather than pursuing pleasure: a philosophical thesis, not an established psychological law. See *Counsels and Maxims* (1851), [section 1](https://www.gutenberg.org/files/10715/10715-h/10715-h.htm).
 
 ## Art and literature
 
-**Sculpture by removal (*per via di levare*).** In carving, form is produced by taking material away from a block, guided by a judgment of what does not belong in the emerging figure, rather than assembling it from parts. See Michelangelo's letter to Benedetto Varchi (1547).
+**Sculpture by removal (*per via di levare*).** In carving, form is produced by taking material away from a block, guided by a judgment of what does not belong in the emerging figure, rather than assembling it from parts. See [Michelangelo's letter to Benedetto Varchi](https://it.wikisource.org/wiki/Lettera_a_messer_Benedetto_Varchi) (1547).
 
-**Editing and the art of omission.** Remove words, scenes and explanations that do not serve the work; Hemingway's iceberg theory goes further, holding that meaningful material may be deliberately omitted while still informing what remains. See Hemingway, *Death in the Afternoon* (1932).
+**Editing and the art of omission.** Remove words, scenes and explanations that do not serve the work; Hemingway's iceberg theory goes further, holding that meaningful material may be deliberately omitted while still informing what remains. See Hemingway, [*Death in the Afternoon*](https://en.wikipedia.org/wiki/Death_in_the_Afternoon) (1932).
 
-**Perfection through subtraction.** Antoine de Saint-Exupéry describes design attaining perfection when there is no longer anything to remove. See *Wind, Sand and Stars* (1939), translated by Lewis Galantière.
+**Perfection through subtraction.** Antoine de Saint-Exupéry describes design attaining perfection when there is no longer anything to remove. See [*Wind, Sand and Stars*](https://en.wikipedia.org/wiki/Wind,_Sand_and_Stars) (1939), translated by Lewis Galantière.
 
-**The detective's method.** Sherlock Holmes expresses the logic of exhaustive elimination: "when you have eliminated the impossible, whatever remains, however improbable, must be the truth" (*The Sign of the Four*, 1890, Arthur Conan Doyle). The inference depends on correctly excluding alternatives and having considered all relevant possibilities.
+**The detective's method.** Sherlock Holmes expresses the logic of exhaustive elimination: "when you have eliminated the impossible, whatever remains, however improbable, must be the truth" ([*The Sign of the Four*](https://en.wikipedia.org/wiki/The_Sign_of_the_Four), 1890, Arthur Conan Doyle). The inference depends on correctly excluding alternatives and having considered all relevant possibilities.
 
 ## Everyday life
 
@@ -217,7 +217,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Learning by eliminating errors.** Find recurring mistakes through practice and feedback, then systematically correct them rather than merely accumulating additional techniques or information; see [deliberate practice](https://en.wikipedia.org/wiki/Practice_(learning_method)).
 
-**Reducing destructive relationship patterns.** Identify and interrupt patterns of criticism, contempt, defensiveness and stonewalling rather than assuming additional positive experiences will compensate for them. See John Gottman and Nan Silver, *The Seven Principles for Making Marriage Work* (1999).
+**Reducing destructive relationship patterns.** Identify and interrupt patterns of criticism, contempt, defensiveness and stonewalling rather than assuming additional positive experiences will compensate for them. See John Gottman and Nan Silver, [*The Seven Principles for Making Marriage Work*](https://en.wikipedia.org/wiki/The_Seven_Principles_for_Making_Marriage_Work) (1999).
 
 **Clarification and reduction in cooking.** Remove suspended impurities from a stock or excess water from a sauce to produce clarity or concentration. These are elementary physical forms of improvement through targeted subtraction, not claims about taste being universally improved by less.
 
@@ -244,8 +244,8 @@ The principle is not that less is always better. It is most promising when the s
 A small set of works that connect the principle across domains, rather than an exhaustive bibliography:
 
 - Leidy Klotz, [*Subtract: The Untapped Science of Less*](https://us.macmillan.com/books/9781250249876/subtract/) (2021). The psychology and design practice of improving by subtraction.
-- Nassim Nicholas Taleb, *Antifragile: Things That Gain from Disorder* (2012), Book VI, and the wider *Incerto* (*Fooled by Randomness*, *The Black Swan*, *Antifragile*, *Skin in the Game*). Via negativa, error removal, fragility and survival under uncertainty.
-- Karl Popper, *Conjectures and Refutations: The Growth of Scientific Knowledge* (1963) and *Objective Knowledge: An Evolutionary Approach* (1972). Knowledge as conjecture and error elimination.
+- Nassim Nicholas Taleb, [*Antifragile: Things That Gain from Disorder*](https://en.wikipedia.org/wiki/Antifragile_(book)) (2012), Book VI, and the wider [*Incerto*](https://www.penguinrandomhouse.com/series/INO/incerto/) ([*Fooled by Randomness*](https://en.wikipedia.org/wiki/Fooled_by_Randomness), [*The Black Swan*](https://en.wikipedia.org/wiki/The_Black_Swan_(Taleb_book)), [*Antifragile*](https://en.wikipedia.org/wiki/Antifragile_(book)), [*Skin in the Game*](https://en.wikipedia.org/wiki/Skin_in_the_Game_(book))). Via negativa, error removal, fragility and survival under uncertainty.
+- Karl Popper, [*Conjectures and Refutations: The Growth of Scientific Knowledge*](https://www.routledge.com/link/link/p/book/9780415285940) (1963) and [*Objective Knowledge: An Evolutionary Approach*](https://www.routledge.com/Objective-Knowledge-An-Evolutionary-Approach/Popper/p/book/9781041139225) (1972). Knowledge as conjecture and error elimination.
 - Donald T. Campbell, [*Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes*](https://pubmed.ncbi.nlm.nih.gov/13690223/) (1960). A general selectionist account of creativity and knowledge acquisition.
 
 ---
