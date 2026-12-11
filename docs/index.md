@@ -7,9 +7,7 @@ This document is a living collection of ideas, methods, and mechanisms from acro
 
 > **Negative selection** is a way of discovering, choosing, or improving something by selectively eliminating, suppressing, or excluding what fails a test, violates a constraint, or contributes an unwanted property. Instead of specifying the desired outcome in full and constructing or selecting it directly, the method specifies what must go, allowing a solution, a viable set of alternatives, or an improved system to emerge from what remains. It can be deliberate or emergent, and can work alongside positive selection. The distinguishing feature is that exclusion does substantive work in reaching the outcome: mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
 
-## The common pattern
-
-![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](/assets/negative-selection-process.svg)
+![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
 
 Across many domains, negative selection works by excluding what fails rather than specifying the right answer in full at the start. The pattern is usually: generate or encounter variation, apply a negative test, eliminate failures, retain what survives, and repeat. Often a positive choice or optimization happens only after this pruning stage.
 
