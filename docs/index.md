@@ -207,7 +207,9 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ## Related ideas and boundaries
 
-Not every negative, subtractive or selective process belongs here. These are useful neighbours, limiting cases, or things that are easily confused with the principle:
+Not every negative, subtractive or selective process belongs in he above list.
+
+Below are useful neighbours, limiting cases, or things that are easily confused with the principle:
 
 - **Negative evidence and inference from residues (science):** Mill's method of residues, Neptune's discovery, missing transverse momentum, residual analysis and archaeological postholes reveal information through discrepancies or absence. Subtracting a known contribution is not necessarily eliminating a candidate or an unwanted component; it qualifies when the discrepancy is used to rule out explanations.
 - **Minimax, regret minimization and the Kelly criterion (decision theory):** optimizing a loss, regret or expected log growth is still optimization. The negative-selection aspect is a separate operation that excludes unacceptable outcomes or strategies, not a change in the sign of an objective.
