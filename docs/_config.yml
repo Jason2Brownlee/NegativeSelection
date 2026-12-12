@@ -2,3 +2,9 @@ theme: jekyll-theme-primer
 title: Negative Selection
 description: Exploring the principle of negative selection across science and the humanities.
 lang: en
+
+url: "https://jasonbrownlee.me"
+baseurl: "/NegativeSelection"
+
+plugins:
+  - jekyll-sitemap

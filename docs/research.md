@@ -46,6 +46,9 @@ Reviews will be added as they are completed.
 - [John R. Platt (1964) — Strong Inference](literature/platt-1964-strong-inference)
 - [Forrest et al. (1994) — Self-Nonself Discrimination in a Computer](literature/forrest-1994-negative-selection)
 
+**Books:**
+
+
 ## Open questions
 
 - Is there a single general mechanism underlying the different manifestations of negative selection?
