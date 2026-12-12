@@ -15,7 +15,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
 
-**Ongoing research.** The [Negative Selection Research](research) programme extends this catalogue through cross-disciplinary synthesis, formal models, computational experiments, and critical reviews of the literature, investigating when, why, and how negative selection works.
+**Ongoing research.** The [Negative Selection Research](research) program extends this catalogue through cross-disciplinary synthesis, formal models, computational experiments, and critical reviews of the literature, investigating when, why, and how negative selection works.
 
 <!-- Editorial rule: one idea per paragraph, a bold descriptive title, one or two sentences specifying what is excluded and what emerges, and a useful reference where possible. Prefer named, independently developed mechanisms to loose analogies. Keep conjectures and boundary cases explicit; consolidate duplicates. Update the date and contents when editing. -->
 
@@ -93,7 +93,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ## Scientific method and epistemology
 
-**Falsificationism.** Karl Popper proposed that scientific knowledge advances through conjectures exposed to serious attempts at refutation; surviving theories are provisionally retained, not verified as true. See [*The Logic of Scientific Discovery*](https://en.wikipedia.org/wiki/The_Logic_of_Scientific_Discovery) (English edition, 1959) and [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963).
+**Falsificationism.** Test conjectures by attempting to produce observations incompatible with their predictions, provisionally retaining survivors and revising or rejecting failed hypotheses; a failed prediction may implicate auxiliary assumptions rather than the theory alone. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 1 and 10.
 
 **Strong inference and multiple working hypotheses.** Develop competing explanations, design experiments whose alternative outcomes can exclude one or more candidates, and repeatedly refine the survivors; maintaining several working hypotheses also helps reduce attachment to a favourite explanation. See T. C. Chamberlin (1890), [*The Method of Multiple Working Hypotheses*](https://doi.org/10.1126/science.ns-15.366.92), and John R. Platt (1964), [Strong Inference](https://doi.org/10.1126/science.146.3642.347).
 
@@ -105,9 +105,11 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Scientific exclusion limits.** Experiments in physics and astronomy can rule out regions of parameter space, such as combinations of particle mass and interaction strength incompatible with observations, progressively constraining possible models without identifying a unique one. See [CERN's searches for dark matter](https://home.cern/science/physics/dark-matter).
 
-**Evolutionary epistemology and error elimination.** An evolutionary view of knowledge treats candidate solutions as variations subjected to selective tests, with unsuccessful ones discarded and survivors retained for further development. See Popper, [*Objective Knowledge*](https://www.routledge.com/Objective-Knowledge-An-Evolutionary-Approach/Popper/p/book/9781041139225) (1972), and Campbell (1960), [Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](https://pubmed.ncbi.nlm.nih.gov/13690223/).
+**Evolutionary epistemology and error elimination.** Generate numerous and diverse tentative solutions, expose their weaknesses to severe tests and use the errors discovered to guide subsequent conjectures; progress requires a productive supply of alternatives and occasional empirical success, not elimination alone. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 10 and 15; retain the existing references to *Objective Knowledge* and Campbell (1960).
 
 **Identification by elimination.** Dichotomous identification keys and forensic exclusion tests narrow candidate identities by ruling out those inconsistent with observed characteristics; a unique match is conclusive only relative to the alternatives and assumptions considered. See [identification keys](https://en.wikipedia.org/wiki/Identification_key).
+
+**Critical traditions.** Transmit not only ideas but also a practice of inviting criticism, allowing inherited explanations to be corrected or rejected without discarding the institutions and knowledge that make criticism possible. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 4 and 5. *(Scientific method and epistemology; a mechanism enabling negative selection rather than a new test rule.)*
 
 ## Psychology and decision-making
 
@@ -165,6 +167,8 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Failure-driven design correction.** Investigate contained failures and use the resulting evidence to eliminate unsafe designs, assumptions or procedures from subsequent iterations; the system can learn without every individual component surviving. See Henry Petroski, [*To Engineer Is Human: The Role of Failure in Successful Design*](https://us.macmillan.com/books/9781250228079/toengineerishuman/), and Taleb, [*Antifragile*](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) (2012), Chapter 4, pp. 71–73. *(Could instead be incorporated into Designing out failure if the two entries would be redundant.)*
 
+**Technological impossibility constraints.** Use established no-go results or conditional constraints to exclude infeasible classes of designs and interventions before constructing or testing individual proposals. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapter 16, § IX. *(Engineering and design; optional cross-reference to robust feasibility and search by pruning.)*
+
 ## Economics and risk
 
 **Via negativa (Taleb).** In complex, poorly understood and potentially fat-tailed domains, removing identified sources of harm or fragility may be more dependable than adding interventions with uncertain effects; the advantage depends on the reliability of the rejection criterion, the consequences of omission and the costs of removal. See Taleb, [*Antifragile*](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) (2012), Book VI, especially pp. 301–305, and Chapter 7, pp. 119–120.
@@ -185,15 +189,19 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ## Ethics, law and politics
 
-**Negative utilitarianism and suffering reduction.** Give priority to preventing or eliminating suffering rather than maximizing aggregate happiness; a good society is approached by addressing identifiable harms. See Popper, [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies) (1945), Vol. I, and [negative utilitarianism](https://en.wikipedia.org/wiki/Negative_utilitarianism).
+**Harm reduction as a political objective.** Prioritize the correction of concrete and avoidable miseries over the political realization of a complete ideal of happiness; particular harmful conditions may require constructive remedies rather than literal subtraction. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 16 and 18. This could refine the existing negative utilitarianism entry, retaining its earlier reference without implying that Popper endorses every strong form of negative utilitarianism.
 
 **Negative liberty.** Freedom in Isaiah Berlin's negative sense is the domain in which a person is not obstructed by others; removing coercive constraints expands that domain without specifying what the individual should do with it. See Berlin, [*Two Concepts of Liberty*](https://en.wikipedia.org/wiki/Two_Concepts_of_Liberty) (1958).
 
 **Prohibitory rules and negative-list regulation.** Specify forbidden conduct or transactions and leave the remaining space open to individual choice, rather than enumerate everything permitted; constitutional prohibitions on state interference and negative-list trade agreements illustrate the approach. See [negative rights](https://en.wikipedia.org/wiki/Negative_and_positive_rights).
 
-**Institutional error correction.** Popper's account of democratic institutions emphasizes the ability to remove bad rulers peacefully and correct harmful policies rather than the ability to identify ideal rulers in advance. See [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies) (1945), Vol. I, chapter 7.
+**Institutional error correction.** Design democratic institutions to enable the peaceful removal of failed rulers and the correction of harmful policies without requiring the identification of ideal rulers in advance; free criticism and institutional continuity support this capacity. See Popper, *The Open Society and Its Enemies* (1945), Vol. I, Chapter 7, and [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapter 16.
 
 **Precautionary exclusion of high-consequence interventions.** Withhold or reject proposed interventions that lack sufficient evidence of safety or benefit relative to their potential for serious, irreversible harm, while also considering the risks of inaction. See Taleb, [*Antifragile*](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) (2012), Chapter 21, pp. 336–340, 348–349, and the [precautionary principle](https://en.wikipedia.org/wiki/Precautionary_principle). *(Alternatively consolidate with Robust feasibility and safety constraints; the difference is the evidential burden.)*
+
+**Piecemeal social engineering.** Target identifiable social defects through limited, revisable reforms rather than reconstructing society wholesale, preserving functioning institutions and allowing unwanted consequences to inform correction. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 16 and 18. *(Ethics, law and politics.)*
+
+**Liberal razor.** Exclude unnecessary coercive state powers while retaining those needed to protect freedom and maintain institutions; the test of necessity is itself subject to criticism. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapter 17, §3. *(Ethics, law and politics; optional consolidation with prohibitory rules and negative liberty.)*
 
 ## Religion and philosophy
 
@@ -251,6 +259,10 @@ Below are useful neighbours, limiting cases, or things that are easily confused 
 - - **Surviving a filter versus satisfying the full objective:** eliminating candidates that violate a necessary constraint yields a feasible set, not necessarily a useful, complete or optimal solution; even exhaustive negative selection can leave structural blind spots. See Forrest et al. (1994), [Self-Nonself Discrimination in a Computer](https://doi.org/10.1109/RISP.1994.296580), and D'haeseleer, Forrest and Helman (1996), [An Immunological Approach to Change Detection: Algorithms, Analysis and Implications](https://asu.elsevierpure.com/en/publications/immunological-approach-to-change-detection-algorithms-analysis-an/).
 - **Selection versus adaptation:** a stress test can increase the mean robustness of a surviving cohort by eliminating weaker members, without strengthening any survivor. Measure attrition and within-unit change separately. See Taleb (2012), Chapter 4, p. 76.
 - **Corrupted selection and publication bias:** suppressing inconvenient observations while retaining favourable results uses an exclusion mechanism to reinforce a preferred conclusion rather than test it. Distinguish rejecting hypotheses by evidence from rejecting evidence by hypothesis. See Taleb (2012), Chapter 24, pp. 416–419, and [Ioannidis (2005)](https://doi.org/10.1371/journal.pmed.0020124).
+- **Failure detection versus error localization.** A failed test may exclude a combination of assumptions without identifying the defective member; targeted removal requires further evidence or controlled interventions. See Popper (1963), Chapter 10, §4.
+- **Selection pressure and premature rejection.** Early failure may justify revision rather than abandonment when a candidate is still being developed; bounded protection should not become permanent immunity from independently testable criticism. See Popper (1963), Chapter 1, §§ VI–VII.
+- **The unit and cost of selection.** Transfer the burden of failure to testable hypotheses, simulations or prototypes when possible, while checking that these substitutes faithfully represent relevant real-world failure modes. See Popper (1963), Chapter 1, § VII. This is best treated as a general methodological principle, complementing the existing failure-driven design correction entry.
+- **Progress versus survival.** Even a well-designed elimination process requires adequate variation, retention of useful information and an independent account of improvement. See Popper (1963), Chapters 10 and 15. Incorporate this into the existing discussion of discriminating tests and surviving a filter rather than adding a redundant standalone entry.
 
 The principle is not that less is always better. It is most promising when the space of possible solutions is large, unwanted properties are easier to recognize than desirable outcomes are to specify, and elimination is reliable or reversible. In nonlinear or high-stakes systems, removal can itself cause unforeseen harms. A poor filter eliminates good alternatives, a weak filter preserves bad ones, and an empty set of survivors is not a solution. Often the useful pattern is **generate variation → test against constraints → eliminate failures → choose, refine or generate again**. A method for narrowing possibilities need not also be a method for generating them.
 
@@ -263,7 +275,7 @@ A small set of works that connect the principle across domains, rather than an e
 - Karl Popper, [*Conjectures and Refutations: The Growth of Scientific Knowledge*](https://www.routledge.com/link/link/p/book/9780415285940) (1963) and [*Objective Knowledge: An Evolutionary Approach*](https://www.routledge.com/Objective-Knowledge-An-Evolutionary-Approach/Popper/p/book/9781041139225) (1972). Knowledge as conjecture and error elimination.
 - Donald T. Campbell, [*Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes*](https://pubmed.ncbi.nlm.nih.gov/13690223/) (1960). A general selectionist account of creativity and knowledge acquisition.
 
-For more detailed investigations, see the [research programme and literature reviews](research).
+For more detailed investigations, see the [research program and literature reviews](research).
 
 ---
 

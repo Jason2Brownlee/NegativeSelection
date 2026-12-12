@@ -49,6 +49,7 @@ Reviews will be added as they are completed.
 **Books:**
 
 - [Taleb (2012) — Antifragile: Things That Gain from Disorder](literature/taleb-2012-antifragile)
+- [Karl Popper (1963) — Conjectures and Refutations: The Growth of Scientific Knowledge](literature/popper-1963-conjectures-and-refutations)
 
 ## Open questions
 
