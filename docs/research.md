@@ -8,7 +8,7 @@ title: Negative Selection Research
 
 **Working thesis**
 
-> Negative selection may provide a general methodology for discovering solutions and improving systems when we possess insufficient knowledge to specify the desired outcome, but sufficient knowledge to recognize what must be eliminated or avoided.
+> Negative selection may provide a general methodology for discovery, choice, and improvement when exclusion criteria are more accessible, reliable, informative, or economical than complete positive specifications, or when targeted removal releases useful capacity or reveals causal structure. Its advantage is conditional on the alternatives, representation, tests, system interactions, and costs of selection errors.
 
 This research program seeks to understand the mechanisms underlying this principle, establish the conditions under which it is advantageous, identify its limitations, and investigate how it can be applied to new problems.
 
@@ -24,6 +24,10 @@ Research seeking to abstract and generalize negative selection across discipline
 - **Principles of negative selection.** Develop general principles that explain when, why, and how selective elimination is effective.
 - **A general model of negative selection.** Develop a formal framework for representing negative selection mechanisms.
 - **Conditions and limitations.** Investigate the advantages, failure modes, boundary conditions, and relationship to positive selection.
+
+Current version:
+
+* [Negative Selection — A General Synthesis](synthesis/synthesis)
 
 ## Computational experiments
 

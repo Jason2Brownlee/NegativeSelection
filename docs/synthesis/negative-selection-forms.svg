@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" role="img" aria-labelledby="title desc">
+  <title id="title">Three forms of negative selection</title>
+  <desc id="desc">Restriction rules out candidate possibilities. Attrition filters a population. Intervention removes a system component and changes the interactions among remaining components. Each requires an independent check of the outcome.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#64748b"/></marker>
+    <style>
+      text {font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; fill:#243446;}
+      .head {font-size:17px;font-weight:650;}.small{font-size:13px;fill:#526273;}.label{font-size:14px;font-weight:600;}.line{stroke:#64748b;stroke-width:1.6;fill:none;}.keep{fill:#e2f0ea;stroke:#32745e;stroke-width:1.6;}.reject{fill:#f8e6e2;stroke:#a95249;stroke-width:1.6;stroke-dasharray:4 3;}.panel{fill:#fff;stroke:#d8dfe6;stroke-width:1;}.cross{stroke:#a95249;stroke-width:1.8;stroke-linecap:round;}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="840" height="410" rx="12" fill="#fafbfc"/>
+  <g transform="translate(15 15)">
+    <rect class="panel" width="260" height="312" rx="8"/>
+    <text class="head" x="130" y="30" text-anchor="middle">I. Restriction</text>
+    <text class="small" x="130" y="52" text-anchor="middle">Candidate possibilities</text>
+    <g transform="translate(49 71)">
+      <rect class="keep" x="0" y="0" width="48" height="31" rx="5"/><text class="label" x="24" y="21" text-anchor="middle">A</text>
+      <rect class="reject" x="57" y="0" width="48" height="31" rx="5"/><text class="label" x="81" y="21" text-anchor="middle">B</text>
+      <rect class="keep" x="114" y="0" width="48" height="31" rx="5"/><text class="label" x="138" y="21" text-anchor="middle">C</text>
+      <rect class="reject" x="0" y="40" width="48" height="31" rx="5"/><text class="label" x="24" y="61" text-anchor="middle">D</text>
+      <rect class="keep" x="57" y="40" width="48" height="31" rx="5"/><text class="label" x="81" y="61" text-anchor="middle">E</text>
+      <rect class="reject" x="114" y="40" width="48" height="31" rx="5"/><text class="label" x="138" y="61" text-anchor="middle">F</text>
+    </g>
+    <path class="line" d="M130 151 V193" marker-end="url(#arrow)"/>
+    <text class="small" x="143" y="177">rule out</text>
+    <g transform="translate(49 204)">
+      <rect class="keep" width="48" height="31" rx="5"/><text class="label" x="24" y="21" text-anchor="middle">A</text>
+      <rect class="keep" x="57" width="48" height="31" rx="5"/><text class="label" x="81" y="21" text-anchor="middle">E</text>
+      <rect class="keep" x="114" width="48" height="31" rx="5"/><text class="label" x="138" y="21" text-anchor="middle">C</text>
+    </g>
+    <text class="label" x="130" y="262" text-anchor="middle">Narrower feasible set</text>
+    <text class="small" x="130" y="283" text-anchor="middle">Check soundness and completeness</text>
+  </g>
+  <g transform="translate(290 15)">
+    <rect class="panel" width="260" height="312" rx="8"/>
+    <text class="head" x="130" y="30" text-anchor="middle">II. Selective attrition</text>
+    <text class="small" x="130" y="52" text-anchor="middle">Population or stream</text>
+    <g transform="translate(47 85)">
+      <circle class="keep" cx="12" cy="0" r="12"/><circle class="reject" cx="48" cy="0" r="12"/><circle class="keep" cx="84" cy="0" r="12"/><circle class="keep" cx="120" cy="0" r="12"/><circle class="reject" cx="156" cy="0" r="12"/>
+      <circle class="keep" cx="12" cy="38" r="12"/><circle class="keep" cx="48" cy="38" r="12"/><circle class="reject" cx="84" cy="38" r="12"/><circle class="keep" cx="120" cy="38" r="12"/><circle class="reject" cx="156" cy="38" r="12"/>
+    </g>
+    <path class="line" d="M130 151 V193" marker-end="url(#arrow)"/>
+    <text class="small" x="143" y="177">filter</text>
+    <g transform="translate(47 219)">
+      <circle class="keep" cx="12" cy="0" r="12"/><circle class="keep" cx="41" cy="0" r="12"/><circle class="keep" cx="70" cy="0" r="12"/><circle class="keep" cx="99" cy="0" r="12"/><circle class="keep" cx="128" cy="0" r="12"/><circle class="reject" cx="157" cy="0" r="12"/>
+    </g>
+    <text class="label" x="130" y="262" text-anchor="middle">Changed composition</text>
+    <text class="small" x="130" y="283" text-anchor="middle">Check quality, yield and diversity</text>
+  </g>
+  <g transform="translate(565 15)">
+    <rect class="panel" width="260" height="312" rx="8"/>
+    <text class="head" x="130" y="30" text-anchor="middle">III. Selective intervention</text>
+    <text class="small" x="130" y="52" text-anchor="middle">Interacting components</text>
+    <g transform="translate(40 65)">
+      <path class="line" d="M22 44 L90 15 L158 44 M22 44 L90 73 L158 44 M90 15 V73"/>
+      <circle class="keep" cx="22" cy="44" r="14"/><circle class="keep" cx="158" cy="44" r="14"/><circle class="reject" cx="90" cy="15" r="14"/><circle class="keep" cx="90" cy="73" r="14"/>
+      <path class="cross" d="M85 10 L95 20 M95 10 L85 20"/>
+    </g>
+    <path class="line" d="M130 157 V193" marker-end="url(#arrow)"/>
+    <text class="small" x="143" y="177">remove</text>
+    <g transform="translate(40 207)">
+      <path class="line" d="M22 4 L90 24 L158 4"/>
+      <circle class="keep" cx="22" cy="4" r="14"/><circle class="keep" cx="158" cy="4" r="14"/><circle class="keep" cx="90" cy="24" r="14"/>
+    </g>
+    <text class="label" x="130" y="262" text-anchor="middle">Changed causal structure</text>
+    <text class="small" x="130" y="283" text-anchor="middle">Check function, effects or learning</text>
+  </g>
+  <rect x="15" y="342" width="810" height="53" rx="7" fill="#eef1f4"/>
+  <text class="label" x="420" y="363" text-anchor="middle">Shared principle: exclusion does substantive work</text>
+  <text class="small" x="420" y="382" text-anchor="middle">Distinct mechanisms, independent success criteria; none guarantees improvement by itself.</text>
+</svg>

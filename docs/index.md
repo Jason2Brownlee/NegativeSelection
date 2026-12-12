@@ -3,15 +3,15 @@ title: Negative Selection
 ---
 # Negative Selection
 **_Discovery by elimination_**\
-*Last updated: 12 December 2026 · [Jason Brownlee](https://jasonbrownlee.me/)*
+*Last updated: 13 December 2026 · [Jason Brownlee](https://jasonbrownlee.me/)*
 
 This document is a living collection of ideas, methods, and mechanisms from across science and the humanities that embody the principle of *negative selection*, assembled as notes for a possible future monograph.
 
-> **Negative selection** is a way of discovering, choosing, or improving something by selectively eliminating, suppressing, or excluding what fails a test, violates a constraint, or contributes an unwanted property. Instead of specifying the desired outcome in full and constructing or selecting it directly, the method specifies what must go, allowing a solution, a viable set of alternatives, or an improved system to emerge from what remains. It can be deliberate or emergent, and can work alongside positive selection. The distinguishing feature is that exclusion does substantive work in reaching the outcome: mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
+> **Negative selection** is a way of discovering, choosing, or improving something through selective elimination, suppression, or exclusion, guided by a test, constraint, causal role, or differential selection pressure. Exclusion does substantive work by narrowing possibilities, changing the composition of a population, or altering a system to improve or reveal its properties. It can be deliberate or emergent and can work alongside positive selection. Often it exploits knowledge of what must be ruled out without requiring a complete specification of the desired outcome. Mere negation, indiscriminate reduction, or maximization expressed as minimization is not enough.
 
 **The common pattern**
 
-Across many domains, negative selection works by excluding what fails rather than specifying the right answer in full at the start. The pattern is usually: generate or encounter variation, apply a negative test, eliminate failures, retain what survives, and repeat. Often a positive choice or optimization happens only after this pruning stage.
+Negative selection can narrow a space of possibilities, enrich a population, or change a system through targeted removal. A common iterative pattern is to generate or encounter variation, apply a discriminating test or pressure, eliminate or suppress failures, retain what survives, and use feedback to refine or generate further alternatives. Positive selection and constructive change may occur before, during, or after exclusion. Not every mechanism is iterative, and survival alone does not establish success.
 
 ![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
 
