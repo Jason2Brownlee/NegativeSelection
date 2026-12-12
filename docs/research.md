@@ -44,6 +44,7 @@ Reviews will be added as they are completed.
 
 - [Adams et al. (2021) — People systematically overlook subtractive changes](literature/adams-et-al-2021)
 - [John R. Platt (1964) — Strong Inference](literature/platt-1964-strong-inference)
+- [Forrest et al. (1994) — Self-Nonself Discrimination in a Computer](literature/forrest-1994-negative-selection)
 
 ## Open questions
 
@@ -55,5 +56,3 @@ Reviews will be added as they are completed.
 - How can negative selection discover genuinely novel outcomes?
 - When does selective elimination degrade rather than improve a system?
 - How can negative and positive selection be combined most effectively?
-
-
