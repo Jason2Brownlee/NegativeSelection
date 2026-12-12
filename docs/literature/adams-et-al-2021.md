@@ -4,12 +4,6 @@
 
 Gabrielle S. Adams, Benjamin A. Converse, Andrew H. Hales and Leidy E. Klotz (2021). [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y). *Nature*, 592(7853), 258–261. Published online 7 April 2021; issue dated 8 April 2021. Received 7 July 2020; accepted 22 February 2021. All four authors contributed equally.
 
-- **Version:** published journal article in English; no separate edition or translator applies.
-- **Primary source:** supplied `2021AdamsConverseHalesKlotz.pdf`, 17 PDF pages, comprising the four-page article, Methods, extended data and three-page reporting summary.
-- **Public records:** [publisher](https://www.nature.com/articles/s41586-021-03380-y), [PubMed](https://pubmed.ncbi.nlm.nih.gov/33828317/), [data, materials and analysis code](https://osf.io/7v6r2/), [Experiment 1 preregistration](https://osf.io/rkqvw/).
-
-Page references 258–261 denote printed journal pages; references to PDF pages denote the one-based page position in the supplied file. The separate Supplementary Information is not included in this file. Findings from supplementary studies are therefore evaluated to the extent reported in the article and extended data, not as independently audited studies.
-
 ## Overview
 
 This paper provides an experimental account of why people may fail to improve something through subtraction even when removal would be effective, inexpensive or objectively preferable. Its distinctive contribution is to locate a possible disadvantage of negative selection **before the evaluation of alternatives**, in the generation of candidate actions. People may never consider removing a troublesome component because their mental search disproportionately visits additive solutions and terminates when a satisfactory one is found.

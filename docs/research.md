@@ -40,7 +40,10 @@ Critical readings of books and papers through the lens of negative selection, id
 
 Reviews will be added as they are completed.
 
+**Papers:**
+
 - [Adams et al. (2021) — People systematically overlook subtractive changes](literature/adams-et-al-2021)
+- [John R. Platt (1964) — Strong Inference](literature/platt-1964-strong-inference)
 
 ## Open questions
 
@@ -53,37 +56,4 @@ Reviews will be added as they are completed.
 - When does selective elimination degrade rather than improve a system?
 - How can negative and positive selection be combined most effectively?
 
-## Foundational literature
-
-### Papers
-
-- Adams, G. S., Converse, B. A., Hales, A. H., & Klotz, L. (2021).
-  [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y).
-  *Nature*. Experimental evidence that humans systematically overlook subtractive solutions when attempting to improve things.
-
-- Campbell, D. T. (1960).
-  [Blind variation and selective retention in creative thought as in other knowledge processes](https://doi.org/10.1037/h0040373).
-  *Psychological Review*. A general theory of knowledge acquisition and creativity through variation and selection, connecting evolutionary and epistemological processes.
-
-- Platt, J. R. (1964).
-  [Strong Inference](https://doi.org/10.1126/science.146.3642.347).
-  *Science*. An explicit methodology for scientific discovery through the systematic elimination of competing hypotheses.
-
-- Forrest, S., Perelson, A. S., Allen, L., & Cherukuri, R. (1994).
-  [Self-Nonself Discrimination in a Computer](https://doi.org/10.1109/RISP.1994.296580).
-  *IEEE Symposium on Research in Security and Privacy*. The foundational computational negative selection algorithm, inspired by biological immune systems.
-
-### Books
-
-- Klotz, L. (2021).
-  *[Subtract: The Untapped Science of Less](https://leidyklotz.com/subtract/)*.
-  The psychology and practical application of subtraction in problem-solving and design, including why humans overlook subtractive solutions.
-
-- Taleb, N. N. (2012).
-  *Antifragile: Things That Gain from Disorder*.
-  Particularly Book VI: Via Negativa. Subtraction as a methodology for acquiring knowledge, acting under uncertainty, and removing fragility from complex systems.
-
-- Popper, K. R. (1963).
-  *Conjectures and Refutations: The Growth of Scientific Knowledge*.
-  Knowledge acquisition through conjecture, criticism, and error elimination, extending beyond scientific inquiry into philosophy and political institutions.
 
