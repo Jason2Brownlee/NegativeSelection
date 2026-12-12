@@ -109,7 +109,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ## Psychology and decision-making
 
-**Subtraction neglect (additive bias).** People can systematically overlook beneficial subtractive changes while searching for ways to improve objects, ideas or situations; making subtraction salient can help reveal otherwise neglected solutions. See Adams, Converse, Hales and Klotz (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
+**Subtraction neglect (additive bias).** People may overlook beneficial removals during idea generation, before choosing among alternatives; explicitly considering subtraction, repeated search opportunities and reduced cognitive load can help reveal otherwise neglected solutions in experimental tasks. See Adams, Converse, Hales and Klotz (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
 
 **Failure to seek disconfirmation.** People often test hypotheses using examples compatible with their current beliefs rather than seeking observations that distinguish rival hypotheses. Deliberately trying to rule out one's own conjectures is a corrective strategy. See Wason (1960), [On the Failure to Eliminate Hypotheses in a Conceptual Task](https://doi.org/10.1080/17470216008416717).
 
@@ -155,7 +155,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Topology optimization.** Some structural design methods begin with a material-filled design domain and progressively remove inefficient material while maintaining required strength or stiffness, producing forms not necessarily anticipated by the designer. See [evolutionary structural optimization](https://en.wikipedia.org/wiki/Evolutionary_structural_optimization).
 
-**Design by subtraction.** Remove features, dependencies, controls or steps that do not contribute to the intended function, and test whether the simpler design works better. See Leidy Klotz, [*Subtract: The Untapped Science of Less*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
+**Design by subtraction.** Explicitly consider removing features, dependencies, controls or steps that contribute unwanted properties or are unnecessary for the required function, and test whether the remaining design satisfies its constraints. See Adams et al. (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Leidy Klotz, [*Subtract: The Untapped Science of Less*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
 
 **Reliability through stress screening.** Subject manufactured components to screening stresses intended to reveal latent defects, removing failures from the delivered population rather than improving every individual unit. See [environmental stress screening](https://en.wikipedia.org/wiki/Environmental_stress_screening).
 
@@ -238,6 +238,7 @@ Below are useful neighbours, limiting cases, or things that are easily confused 
 - **Markedness and default rules (linguistics):** unmarked forms and the Elsewhere Condition describe contrasts or ordering among rules; default-by-exclusion is relevant, but a general theory of grammar as negative selection would require more evidence.
 - **Minimalism, fasting, non-intervention and sleep (lifestyle and biology):** having less or doing nothing is not enough. A selective criterion and a plausible link to the desired result are needed; proposed mechanisms such as sleep-dependent synaptic downscaling require care.
 - **Survivorship bias, the ludic fallacy, fat tails, optionality and the barbell strategy (risk):** important contexts, warnings or consequences in Taleb's work, not necessarily distinct mechanisms of negative selection. Surviving a filter does not establish universal fitness, truth or value.
+- **Subtraction versus selective elimination:** a reduction in component count is not sufficient evidence of negative selection; the removal must do substantive work toward a criterion or discovery. Conversely, a replacement or a process that combines deletion with construction can qualify even when its net component count is unchanged or increases.
 
 The principle is not that less is always better. It is most promising when the space of possible solutions is large, unwanted properties are easier to recognize than desirable outcomes are to specify, and elimination is reliable or reversible. In nonlinear or high-stakes systems, removal can itself cause unforeseen harms. A poor filter eliminates good alternatives, a weak filter preserves bad ones, and an empty set of survivors is not a solution. Often the useful pattern is **generate variation → test against constraints → eliminate failures → choose, refine or generate again**. A method for narrowing possibilities need not also be a method for generating them.
 

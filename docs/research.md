@@ -40,6 +40,8 @@ Critical readings of books and papers through the lens of negative selection, id
 
 Reviews will be added as they are completed.
 
+- [Adams et al. (2021) — People systematically overlook subtractive changes](literature/adams-et-al-2021)
+
 ## Open questions
 
 - Is there a single general mechanism underlying the different manifestations of negative selection?
