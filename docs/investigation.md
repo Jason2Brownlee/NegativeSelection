@@ -47,13 +47,14 @@ Reviews will be added as they are completed.
 **Papers:**
 
 - [Adams et al. (2021) — People systematically overlook subtractive changes](literature/adams-et-al-2021)
-- [John R. Platt (1964) — Strong Inference](literature/platt-1964-strong-inference)
+- [Platt (1964) — Strong Inference](literature/platt-1964-strong-inference)
 - [Forrest et al. (1994) — Self-Nonself Discrimination in a Computer](literature/forrest-1994-negative-selection)
+- [Campbell (1960) — Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](literature/campbell-1960-blind-variation)
 
 **Books:**
 
 - [Taleb (2012) — Antifragile: Things That Gain from Disorder](literature/taleb-2012-antifragile)
-- [Karl Popper (1963) — Conjectures and Refutations: The Growth of Scientific Knowledge](literature/popper-1963-conjectures-and-refutations)
+- [Popper (1963) — Conjectures and Refutations: The Growth of Scientific Knowledge](literature/popper-1963-conjectures-and-refutations)
 - [Klotz (2021) — Subtract: The Untapped Science of Less](literature/klotz-2021-subtract)
 
 ## Open questions
