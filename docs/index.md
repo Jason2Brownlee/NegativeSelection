@@ -15,6 +15,8 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 ![A minimal diagram of the common process in negative selection: generate variation, test against a negative criterion, eliminate failures, retain survivors, and repeat.](negative-selection-process.svg)
 
+**Ongoing research.** The [Negative Selection Research](research) programme extends this catalogue through cross-disciplinary synthesis, formal models, computational experiments, and critical reviews of the literature, investigating when, why, and how negative selection works.
+
 <!-- Editorial rule: one idea per paragraph, a bold descriptive title, one or two sentences specifying what is excluded and what emerges, and a useful reference where possible. Prefer named, independently developed mechanisms to loose analogies. Keep conjectures and boundary cases explicit; consolidate duplicates. Update the date and contents when editing. -->
 
 **Contents:**
@@ -247,6 +249,8 @@ A small set of works that connect the principle across domains, rather than an e
 - Nassim Nicholas Taleb, [*Antifragile: Things That Gain from Disorder*](https://en.wikipedia.org/wiki/Antifragile_(book)) (2012), Book VI, and the wider [*Incerto*](https://www.penguinrandomhouse.com/series/INO/incerto/) ([*Fooled by Randomness*](https://en.wikipedia.org/wiki/Fooled_by_Randomness), [*The Black Swan*](https://en.wikipedia.org/wiki/The_Black_Swan_(Taleb_book)), [*Antifragile*](https://en.wikipedia.org/wiki/Antifragile_(book)), [*Skin in the Game*](https://en.wikipedia.org/wiki/Skin_in_the_Game_(book))). Via negativa, error removal, fragility and survival under uncertainty.
 - Karl Popper, [*Conjectures and Refutations: The Growth of Scientific Knowledge*](https://www.routledge.com/link/link/p/book/9780415285940) (1963) and [*Objective Knowledge: An Evolutionary Approach*](https://www.routledge.com/Objective-Knowledge-An-Evolutionary-Approach/Popper/p/book/9781041139225) (1972). Knowledge as conjecture and error elimination.
 - Donald T. Campbell, [*Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes*](https://pubmed.ncbi.nlm.nih.gov/13690223/) (1960). A general selectionist account of creativity and knowledge acquisition.
+
+For more detailed investigations, see the [research programme and literature reviews](research).
 
 ---
 
