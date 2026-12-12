@@ -15,7 +15,7 @@ The most promising research thesis is conditional: **when relevant exclusion cri
 
 ### Basis and evidence status
 
-This synthesis uses the complete current [catalogue](index.md), [research programme](research.md) and six supplied literature-review documents (linked in §11). It extends rather than replaces their findings. Those documents are critical reviews, not six newly audited primary texts; in particular, the Taleb and Popper reviews explicitly record partial coverage of the original books. Additional published research is used selectively to challenge and formalize the synthesis. Throughout:
+This synthesis uses the complete current [catalogue](../index), [research program](../investigation) and six supplied literature-review documents (linked in §11). It extends rather than replaces their findings. Those documents are critical reviews, not six newly audited primary texts; in particular, the Taleb and Popper reviews explicitly record partial coverage of the original books. Additional published research is used selectively to challenge and formalize the synthesis. Throughout:
 
 - **Established:** standard results or empirical findings within their stated domain and assumptions.
 - **Synthesis:** proposed cross-disciplinary abstraction, distinctions or deductions from explicitly stated models; not a claim of historical influence or originality of the underlying mathematics.
