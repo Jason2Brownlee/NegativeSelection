@@ -10,7 +10,7 @@ title: Negative Selection Research
 
 > Negative selection may provide a general methodology for discovering solutions and improving systems when we possess insufficient knowledge to specify the desired outcome, but sufficient knowledge to recognize what must be eliminated or avoided.
 
-The research programme seeks to understand the mechanisms underlying this principle, establish the conditions under which it is advantageous, identify its limitations, and investigate how it can be applied to new problems.
+This research program seeks to understand the mechanisms underlying this principle, establish the conditions under which it is advantageous, identify its limitations, and investigate how it can be applied to new problems.
 
 This document collects ongoing research into negative selection as a general principle, methodology, and mechanism across science and the humanities. It extends the interdisciplinary [catalogue of negative selection](index.md) through theoretical synthesis, computational experiments, and critical reviews of the literature.
 
