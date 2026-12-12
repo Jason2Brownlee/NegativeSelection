@@ -25,7 +25,7 @@ Research seeking to abstract and generalize negative selection across discipline
 - **A general model of negative selection.** Develop a formal framework for representing negative selection mechanisms.
 - **Conditions and limitations.** Investigate the advantages, failure modes, boundary conditions, and relationship to positive selection.
 
-Current version:
+Current ideas:
 
 * [Negative Selection — A General Synthesis](synthesis/synthesis)
 
@@ -37,6 +37,10 @@ Simple model systems and reproducible computational experiments designed to inve
 - **Imperfect filters.** Investigate the cumulative consequences of erroneous elimination.
 - **Generation and selection.** Explore the interaction between the introduction of variation and selective elimination.
 - **Subtraction in complex systems.** Investigate when selective component removal improves or degrades a system.
+
+Current ideas:
+
+* [Negative Selection under Incomplete Knowledge: Preliminary Experimental Directions](experiments/repertoire-experiments)
 
 ## Literature reviews
 
