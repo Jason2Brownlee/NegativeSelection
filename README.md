@@ -2,7 +2,7 @@
 
 Exploring the principle of negative selection across science and the humanities.
 
-Visit: <https://JasonBrownlee.me/NegativeSelection>
+Visit: <https://JasonBrownlee.me/NegativeSelectionResearch>
 
 
 ## Run locally
