@@ -3,7 +3,7 @@ title: Negative Selection
 ---
 # Negative Selection
 **_Discovery by elimination_**\
-*Last updated: 12 December 2026 · Jason Brownlee*
+*Last updated: 12 December 2026 · [Jason Brownlee](https://jasonbrownlee.me/)*
 
 This document is a living collection of ideas, methods, and mechanisms from across science and the humanities that embody the principle of *negative selection*, assembled as notes for a possible future monograph.
 
@@ -91,6 +91,8 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Dominance elimination in game theory.** Iteratively discard strategies that are strictly worse than another available strategy regardless of opponents' choices, potentially identifying a solution without exhaustively comparing all strategy profiles. See [strategic dominance](https://en.wikipedia.org/wiki/Strategic_dominance).
 
+**Braess's paradox (network design by link removal).** In some congested networks with decentralized route choice, removing a link changes users' incentives and can improve the resulting equilibrium travel costs, even though the feasible route set shrinks. The improvement depends on network structure, demand, cost functions and the selection dynamics. See Braess (1968), [*On a Paradox of Traffic Planning*](https://doi.org/10.1287/trsc.1050.0127) (English translation, 2005).
+
 ## Scientific method and epistemology
 
 **Falsificationism.** Test conjectures by attempting to produce observations incompatible with their predictions, provisionally retaining survivors and revising or rejecting failed hypotheses; a failed prediction may implicate auxiliary assumptions rather than the theory alone. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 1 and 10.
@@ -111,9 +113,11 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Critical traditions.** Transmit not only ideas but also a practice of inviting criticism, allowing inherited explanations to be corrected or rejected without discarding the institutions and knowledge that make criticism possible. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapters 4 and 5. *(Scientific method and epistemology; a mechanism enabling negative selection rather than a new test rule.)*
 
+**Selective collection weeding.** Evaluate individual holdings or records for relevance, redundancy, condition and preservation value, removing or transferring those that fail the collection's criteria while avoiding indiscriminate destruction and protecting rare materials. See Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapter 8, §1, and Blair, [*Too Much to Know*](https://doi.org/10.12987/9780300168495) (2010), for historical information-management context.
+
 ## Psychology and decision-making
 
-**Subtraction neglect (additive bias).** People may overlook beneficial removals during idea generation, before choosing among alternatives; explicitly considering subtraction, repeated search opportunities and reduced cognitive load can help reveal otherwise neglected solutions in experimental tasks. See Adams, Converse, Hales and Klotz (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
+**Subtraction neglect (additive bias).** People may overlook beneficial removals during candidate generation, independently of reluctance to choose a removal once it is considered; explicit cues, repeated opportunities and available cognitive resources can help uncover missed alternatives, with effects depending on the task and population. See Adams et al. (2021), [*People systematically overlook subtractive changes*](https://doi.org/10.1038/s41586-021-03380-y); Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapters 1–4; and Juvrud, Myers and Nyström (2024), [*People overlook subtractive changes differently depending on age, culture, and task*](https://doi.org/10.1038/s41598-024-51549-y).
 
 **Failure to seek disconfirmation.** People often test hypotheses using examples compatible with their current beliefs rather than seeking observations that distinguish rival hypotheses. Deliberately trying to rule out one's own conjectures is a corrective strategy. See Wason (1960), [On the Failure to Eliminate Hypotheses in a Conceptual Task](https://doi.org/10.1080/17470216008416717).
 
@@ -126,6 +130,8 @@ Across many domains, negative selection works by excluding what fails rather tha
 **Premortem analysis.** Imagine a planned undertaking has already failed, generate explanations for the failure, and use them to eliminate avoidable weaknesses before proceeding. See Gary Klein, [Performing a Project Premortem](https://hbr.org/2007/09/performing-a-project-premortem) (2007).
 
 **Twenty Questions.** Well-chosen questions exclude large classes of possible answers, making identification possible with few queries. Both yes and no answers can eliminate alternatives; information gain depends on how a question partitions the remaining possibilities, not on its grammatical polarity. See [Twenty Questions](https://en.wikipedia.org/wiki/Twenty_questions).
+
+**Removal of restraining forces.** Kurt Lewin's field theory suggests that desired behavior can sometimes be enabled by eliminating forces that impede it rather than increasing incentives or pressure, potentially reducing tension in the system. The removed force must be a genuine obstacle rather than a necessary safeguard. See Lewin, [*Frontiers in Group Dynamics*](https://doi.org/10.1177/001872674700100103) (1947), and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapter 6, §2.
 
 ## Medicine and public health
 
@@ -159,7 +165,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Topology optimization.** Some structural design methods begin with a material-filled design domain and progressively remove inefficient material while maintaining required strength or stiffness, producing forms not necessarily anticipated by the designer. See [evolutionary structural optimization](https://en.wikipedia.org/wiki/Evolutionary_structural_optimization).
 
-**Design by subtraction.** Explicitly consider removing features, dependencies, controls or steps that contribute unwanted properties or are unnecessary for the required function, and test whether the remaining design satisfies its constraints. See Adams et al. (2021), [People systematically overlook subtractive changes](https://doi.org/10.1038/s41586-021-03380-y), and Leidy Klotz, [*Subtract: The Untapped Science of Less*](https://us.macmillan.com/books/9781250249876/subtract/) (2021).
+**Design by subtraction.** Explicitly generate and test removals of unnecessary features, dependencies or barriers, including a second pass over already adequate designs; the user and surrounding system may supply functions previously assigned to the removed component. See Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapters 3–6, and Adams et al. (2021), [*People systematically overlook subtractive changes*](https://doi.org/10.1038/s41586-021-03380-y).
 
 **Reliability through stress screening.** Subject manufactured components to screening stresses intended to reveal latent defects, removing failures from the delivered population rather than improving every individual unit. See [environmental stress screening](https://en.wikipedia.org/wiki/Environmental_stress_screening).
 
@@ -168,6 +174,10 @@ Across many domains, negative selection works by excluding what fails rather tha
 **Failure-driven design correction.** Investigate contained failures and use the resulting evidence to eliminate unsafe designs, assumptions or procedures from subsequent iterations; the system can learn without every individual component surviving. See Henry Petroski, [*To Engineer Is Human: The Role of Failure in Successful Design*](https://us.macmillan.com/books/9781250228079/toengineerishuman/), and Taleb, [*Antifragile*](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/) (2012), Chapter 4, pp. 71–73. *(Could instead be incorporated into Designing out failure if the two entries would be redundant.)*
 
 **Technological impossibility constraints.** Use established no-go results or conditional constraints to exclude infeasible classes of designs and interventions before constructing or testing individual proposals. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapter 16, § IX. *(Engineering and design; optional cross-reference to robust feasibility and search by pruning.)*
+
+**Removal of graphical clutter (chartjunk).** Remove graphical marks that contribute no relevant information or add distracting redundancy, preserving the visual cues needed to interpret the data. See Tufte, [*The Visual Display of Quantitative Information*](https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/) (1983; second edition 2001).
+
+**Decision-relevant information filtering.** Exclude detail that cannot materially affect the decision at hand, retaining critical constraints and making the remaining information usable within limited attention and time; defer rather than destroy information whose later value is uncertain. See Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapters 6 and 8, and Blair, [*Too Much to Know*](https://doi.org/10.12987/9780300168495) (2010).
 
 ## Economics and risk
 
@@ -203,6 +213,9 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Liberal razor.** Exclude unnecessary coercive state powers while retaining those needed to protect freedom and maintain institutions; the test of necessity is itself subject to criticism. See Popper, [*Conjectures and Refutations*](https://www.routledge.com/link/link/p/book/9780415285940) (1963), Chapter 17, §3. *(Ethics, law and politics; optional consolidation with prohibitory rules and negative liberty.)*
 
+**Retrospective regulatory review.** Periodically test existing rules against their intended purposes and remove or revise those that are ineffective, redundant or unnecessarily burdensome, while preserving protections that remain justified. See US [Executive Order 13563, §6](https://obamawhitehouse.archives.gov/the-press-office/2011/01/18/executive-order-13563-improving-regulation-and-regulatory-review) (2011) and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapter 4, §2.
+
+
 ## Religion and philosophy
 
 **Apophatic theology (via negativa).** Approach the divine by denying inadequate attributes and finite descriptions instead of asserting a positive account that may misrepresent the subject. See Pseudo-Dionysius, [*Mystical Theology*](https://en.wikisource.org/wiki/The_Works_of_Dionysius_the_Areopagite/Mystic_Theology), and Maimonides, [*The Guide for the Perplexed*](https://en.wikipedia.org/wiki/The_Guide_for_the_Perplexed), Part I.
@@ -231,7 +244,7 @@ Across many domains, negative selection works by excluding what fails rather tha
 
 **Choice by exclusion.** Decide where to eat, which house to inspect, or which film to watch by first excluding deal-breakers (allergens, budget, location, genre) and then choosing according to taste among the survivors.
 
-**Productivity through subtraction.** Identify commitments, meetings, tools and interruptions that create more burden than value and remove them, allowing existing priorities to receive more time and attention.
+**Productivity through subtraction.** Review the existing stock of commitments, meetings and interruptions, removing or deferring those that consume more time and attention than their contribution warrants; preventing new commitments alone cannot correct an already overloaded system. See Perlow (1999), [*The Time Famine*](https://doi.org/10.2307/2667031), and Klotz, [*Subtract*](https://us.macmillan.com/books/9781250249937/subtract/) (2021), Chapter 4, §2.
 
 **Learning by eliminating errors.** Find recurring mistakes through practice and feedback, then systematically correct them rather than merely accumulating additional techniques or information; see [deliberate practice](https://en.wikipedia.org/wiki/Practice_(learning_method)).
 
@@ -263,6 +276,10 @@ Below are useful neighbours, limiting cases, or things that are easily confused 
 - **Selection pressure and premature rejection.** Early failure may justify revision rather than abandonment when a candidate is still being developed; bounded protection should not become permanent immunity from independently testable criticism. See Popper (1963), Chapter 1, §§ VI–VII.
 - **The unit and cost of selection.** Transfer the burden of failure to testable hypotheses, simulations or prototypes when possible, while checking that these substitutes faithfully represent relevant real-world failure modes. See Popper (1963), Chapter 1, § VII. This is best treated as a general methodological principle, complementing the existing failure-driven design correction entry.
 - **Progress versus survival.** Even a well-designed elimination process requires adequate variation, retention of useful information and an independent account of improvement. See Popper (1963), Chapters 10 and 15. Incorporate this into the existing discussion of discriminating tests and surviving a filter rather than adding a redundant standalone entry.
+- **Candidate generation versus rejection.** A reliable exclusion test cannot eliminate an unwanted component if the relevant removal is never proposed. Deliberately generating subtractive alternatives complements, but does not replace, their subsequent evaluation.
+- **Contextual rejection versus destruction.** A component that fails a local test can remain useful in another system or at another time; defer, archive or redeploy it where appropriate, particularly when evidence is incomplete or removal would be irreversible.
+- **Removing a component versus removing a function.** An intervention may remove a device or rule while preserving its function through a different component or existing capability; removing the function itself is a separate decision and can cause harm.
+- **Conceptual rejection versus reorganization.** In learning, an incorrect inference may be eliminated while its constituent concepts remain useful in another context. See Smith, diSessa and Roschelle (1994), [*Misconceptions Reconceived*](https://doi.org/10.1207/s15327809jls0302_1). Incorporate under the existing progress, error localization or selection-versus-adaptation boundary rather than treating all learning as deletion.
 
 The principle is not that less is always better. It is most promising when the space of possible solutions is large, unwanted properties are easier to recognize than desirable outcomes are to specify, and elimination is reliable or reversible. In nonlinear or high-stakes systems, removal can itself cause unforeseen harms. A poor filter eliminates good alternatives, a weak filter preserves bad ones, and an empty set of survivors is not a solution. Often the useful pattern is **generate variation → test against constraints → eliminate failures → choose, refine or generate again**. A method for narrowing possibilities need not also be a method for generating them.
 

@@ -50,6 +50,7 @@ Reviews will be added as they are completed.
 
 - [Taleb (2012) — Antifragile: Things That Gain from Disorder](literature/taleb-2012-antifragile)
 - [Karl Popper (1963) — Conjectures and Refutations: The Growth of Scientific Knowledge](literature/popper-1963-conjectures-and-refutations)
+- [Klotz (2021) — Subtract: The Untapped Science of Less](literature/klotz-2021-subtract)
 
 ## Open questions
 
