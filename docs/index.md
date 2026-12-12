@@ -1,7 +1,7 @@
 ---
-title: Negative Selection
+title: Negative Selection Research
 ---
-# Negative Selection
+# Negative Selection Research
 **_Discovery by elimination_**\
 *Last updated: 13 December 2026 · [Jason Brownlee](https://jasonbrownlee.me/)*
 

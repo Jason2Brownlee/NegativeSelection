@@ -1,8 +1,8 @@
 ---
-title: Negative Selection Research
+title: Negative Selection Investigation
 ---
 
-# Negative Selection Research
+# Negative Selection Investigation
 
 ***Investigating the principles of discovery by elimination***
 

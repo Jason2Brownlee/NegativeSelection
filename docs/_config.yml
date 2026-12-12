@@ -4,7 +4,7 @@ description: Exploring the principle of negative selection across science and th
 lang: en
 
 url: "https://jasonbrownlee.me"
-baseurl: "/NegativeSelection"
+baseurl: "/NegativeSelectionResearch"
 
 plugins:
   - jekyll-sitemap
