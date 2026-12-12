@@ -54,6 +54,7 @@ Reviews will be added as they are completed.
 - [Platt (1964) — Strong Inference](literature/platt-1964-strong-inference)
 - [Forrest et al. (1994) — Self-Nonself Discrimination in a Computer](literature/forrest-1994-negative-selection)
 - [Campbell (1960) — Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](literature/campbell-1960-blind-variation)
+- [Esponda, Forrest and Helman (2004) — A Formal Framework for Positive and Negative Detection Schemes](literature/esponda-et-al-2004)
 
 **Books:**
 
