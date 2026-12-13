@@ -1,7 +1,5 @@
 # Next 10 Literature Reviews
 
-5. Zeller, A., and Hildebrandt, R. (2002). Simplifying and isolating failure-inducing input. *IEEE Transactions on Software Engineering*, 28(2), 183–200. [DOI](https://doi.org/10.1109/32.988498) · [Author's website and PDF](https://www.st.cs.uni-saarland.de/publications/details/zeller-tse-2002/).
-
 6. Tversky, A. (1972). Elimination by aspects: A theory of choice. *Psychological Review*, 79(4), 281–299. [DOI](https://doi.org/10.1037/h0032955).
 
 7. Marques-Silva, J. P., and Sakallah, K. A. (1999). GRASP: A search algorithm for propositional satisfiability. *IEEE Transactions on Computers*, 48(5), 506–521. [DOI](https://doi.org/10.1109/12.769433) · [PDF](https://users.encs.concordia.ca/~chvatal/GRASP99.pdf).

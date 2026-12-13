@@ -57,6 +57,7 @@ Reviews will be added as they are completed.
 - [Esponda, Forrest and Helman (2004) — A Formal Framework for Positive and Negative Detection Schemes](literature/esponda-et-al-2004)
 - [Mitchell (1977) — Version Spaces: A Candidate Elimination Approach to Rule Learning](literature/mitchell-1977-version-spaces-review)
 - [Klayman and Ha (1987) — Confirmation, Disconfirmation, and Information in Hypothesis Testing](literature/klayman-ha-1987)
+- [Zeller and Hildebrandt (2002) — Simplifying and Isolating Failure-Inducing Input](literature/zeller-hildebrandt-2002)
 
 **Books:**
 
