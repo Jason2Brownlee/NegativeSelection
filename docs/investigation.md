@@ -6,41 +6,84 @@ title: Negative Selection Investigation
 
 ***Investigating the principles of discovery by elimination***
 
+## Research aim
+
+This research program extends the interdisciplinary [catalog of negative selection](index.md) through comparative analysis, theoretical synthesis, formal modeling, targeted literature reviews, and, where warranted, computational experiments. Its aim is to identify the fundamental forms of negative selection, understand their general properties, explain when and why they work or fail, and investigate whether those insights can be used to design better methods of discovery, choice, adaptation, and improvement.
+
 **Working thesis**
 
 > Negative selection may provide a general methodology for discovery, choice, and improvement when exclusion criteria are more accessible, reliable, informative, or economical than complete positive specifications, or when targeted removal releases useful capacity or reveals causal structure. Its advantage is conditional on the alternatives, representation, tests, system interactions, and costs of selection errors.
 
-And, helpfully:
+A central question is how partial knowledge of what is unacceptable, incompatible, unnecessary, or harmful can support progress without a complete positive specification of success. This is a research hypothesis, not a premise that every instance must satisfy. Natural mechanisms may have no explicit objective or knowledge-bearing agent, and some deliberate forms of negative selection operate with a well-specified target.
 
-> Under certain conditions, knowledge of what is unacceptable, incompatible, unnecessary, or harmful is sufficient to make cumulative progress toward an outcome that cannot yet be fully specified.
+## Scope and contribution
 
-This research program seeks to understand the mechanisms underlying this principle, establish the conditions under which it is advantageous, identify its limitations, and investigate how it can be applied to new problems.
+The catalog's definition and inclusion criterion remain the authority for what counts as negative selection. Selective exclusion must perform substantive work in producing or revealing an outcome, rather than merely describing the complement of what is retained.
 
-This document collects ongoing research into negative selection as a general principle, methodology, and mechanism across science and the humanities. It extends the interdisciplinary [catalogue of negative selection](index.md) through theoretical synthesis, computational experiments, and critical reviews of the literature.
+**Contribution razor**
 
-The aim is to understand the common mechanisms underlying negative selection, establish when and why it is advantageous, identify its limitations, and investigate its application to new problems.
+> Include or pursue material only insofar as it helps characterize, distinguish, explain, predict, evaluate, or exploit a general property of negative selection, or establishes an important condition, limitation, or boundary of its applicability. Its contribution must extend beyond merely demonstrating another instance of the phenomenon.
+
+Use the two razors separately. The inclusion razor governs catalog entries; the contribution razor governs the selection of cases, principles, models, readings, experiments, and applications for the synthesis and monograph. A borderline or excluded phenomenon may still be studied as a contrast or counterexample if it clarifies the boundary.
+
+Potential contributions include:
+
+- **Unification:** relate independently developed mechanisms through a nontrivial shared structure or a useful distinction.
+- **Generalization:** establish where a property from one domain transfers to others, including its assumptions and exceptions.
+- **Explanation and prediction:** derive or establish properties and conditions governing the effectiveness, cost, dynamics, or failure of selective exclusion.
+- **Comparative advantage:** identify when exclusion is preferable to constructive, positive, random, or hybrid alternatives and when it is not.
+- **Methodological transfer:** use an abstract property or mechanism to improve a method or formulate a new application, and evaluate whether it adds practical value.
+- **Discrimination and limits:** identify counterexamples, non-equivalences, missing conditions, and reasons a proposed abstraction does not generalize.
+
+A contribution need not be a new theorem. It must, however, do identifiable work beyond relabeling existing ideas. Distinguish established results, their proposed cross-domain generalizations, and genuinely new conjectures; check relevant prior theory before asserting originality. Negative results and failures of unification are valuable contributions.
+
+## Research questions
+
+- **Structure:** Is there one useful general mechanism, a family of mechanisms, or several distinct processes with limited common structure? What separates negative selection from neighboring concepts?
+- **Properties:** What follows from the organization of exclusion, and under which assumptions? Which results transfer across mechanisms or disciplines?
+- **Conditions:** When can incomplete positive knowledge be offset by reliable exclusion? What roles do representation, information, costs, uncertainty, interactions, and reversibility play?
+- **Dynamics:** How do variation, selection intensity, memory, feedback, and changing environments affect cumulative progress or failure?
+- **Comparative advantage:** When is exclusion better than equivalent positive representations or constructive methods? When are hybrid processes preferable?
+- **Application:** Can the framework guide the design of effective methods, expose new applications, or predict failures that would otherwise be missed?
 
 ## Synthesis
 
-Research seeking to abstract and generalize negative selection across disciplines.
+The immediate objective is a preliminary framework and a prioritized agenda for deeper investigation, rather than a finished theory or monograph.
 
-- **Taxonomy of negative selection.** Identify and distinguish the fundamental forms and mechanisms of negative selection.
-- **Principles of negative selection.** Develop general principles that explain when, why, and how selective elimination is effective.
-- **A general model of negative selection.** Develop a formal framework for representing negative selection mechanisms.
-- **Conditions and limitations.** Investigate the advantages, failure modes, boundary conditions, and relationship to positive selection.
+- **Comparative mechanism analysis.** Encode representative examples using a common descriptive vocabulary: units, criteria or pressures, discrimination, exclusion operations, retained structure, system transitions, memory, and outcomes. Include difficult cases and counterexamples.
+- **Taxonomy.** Compare alternative classifications; distinguish mechanism, purpose, effect, representation, and deliberate versus emergent organization. Do not require mutually exclusive classes without justification.
+- **Conceptual framework.** Develop a minimal shared account in prose and diagrams, with optional processes such as generation, feedback, learning, and recovery made explicit.
+- **Formal models.** Identify useful mathematical representations for different mechanisms and investigate whether they can be related without sacrificing explanatory power. Avoid equations that merely rename the examples.
+- **Principles and propositions.** Organize existing principles by logical status: definitions, structural consequences, established results, empirical regularities, enabling conditions, heuristics, limitations, and conjectures. State assumptions, evidence, and scope.
+- **Contribution assessment.** Compare the candidate framework with existing selection theory, epistemology, cybernetics, search and decision theory, viability theory, and other relevant prior work. Identify what the synthesis may add and what remains unverified.
 
 Current ideas:
 
 * [Negative Selection — A General Synthesis](synthesis/synthesis)
 
+## Research sequence
+
+1. Complete the current round of targeted literature reviews, prioritizing theoretical gaps, boundaries, and counterexamples over additional examples.
+2. Develop an initial synthesis from the canonical catalog and completed reviews: mechanism matrix, provisional taxonomy, conceptual and formal framework seeds, propositions, contribution candidates, and open questions.
+3. Investigate the most consequential elements individually through reasoning, mathematical analysis, worked examples, counterexamples, and targeted source verification.
+4. Use computational or empirical investigations to address specific residual questions that the preceding work cannot adequately settle, or to demonstrate a non-obvious property.
+5. Investigate practical applications and cross-domain transfer where the framework provides a concrete reason to expect usefulness.
+6. Develop the monograph from the resulting evidence and theory, revising the outline as the findings require.
+
+This sequence is iterative rather than a rigid pipeline. The catalog remains a living reference. The proposed monograph should select cases that teach the framework, then elaborate its properties and implications. The theory should determine the book's final organization, not the reverse.
+
 ## Computational experiments
 
-Simple model systems and reproducible computational experiments designed to investigate the properties of negative selection.
+Simple model systems and reproducible computational experiments are useful when they address an explicit proposition, unresolved mechanism, boundary condition, or application. Do not run experiments merely to illustrate an assumed superiority of subtraction or to rediscover an elementary result without a pedagogical reason.
 
-- **Search under uncertainty.** Compare positive, negative, random, and hybrid selection under different conditions of incomplete knowledge.
-- **Imperfect filters.** Investigate the cumulative consequences of erroneous elimination.
-- **Generation and selection.** Explore the interaction between the introduction of variation and selective elimination.
-- **Subtraction in complex systems.** Investigate when selective component removal improves or degrades a system.
+Candidate directions (not commitments):
+
+- **Search under uncertainty.** Investigate when asymmetries of information, representation, and test cost favor negative, positive, random, or hybrid selection.
+- **Imperfect filters.** Examine cumulative false rejection and false retention, dependence among tests, and the value of reversible exclusion.
+- **Generation and selection.** Examine when variation, retained partial solutions, and reusable exclusion information support cumulative search.
+- **Subtraction in complex systems.** Investigate interaction effects, order dependence, preservation of function, and local versus global minimality.
+
+Before undertaking an experiment, specify the question, why reasoning and the literature do not settle it, the simplest suitable model, assumptions, comparator and information budget, independent outcome measures, and what different results would imply. Distinguish demonstrations, exploratory simulations, tests of predictions, and evaluations of applications. Simulations establish behavior within modeled assumptions, not automatically in real domains.
 
 Current ideas:
 
@@ -50,7 +93,7 @@ Current ideas:
 
 Critical readings of books and papers through the lens of negative selection, identifying relevant ideas, mechanisms, evidence, quotations, and connections across disciplines.
 
-Reviews will be added as they are completed.
+Reviews will be added as they are completed. The catalog and completed reviews form the initial evidence base for comparative synthesis; primary sources should be revisited for load-bearing or disputed claims.
 
 **Papers:**
 
@@ -75,13 +118,3 @@ Reviews will be added as they are completed.
 - [Ashby (1960) — Design for a Brain](literature/ashby-1960-design-for-a-brain)
 - [Aubin (1991) — Viability Theory](literature/aubin-1991-viability-theory-review)
 
-## Open questions
-
-- Is there a single general mechanism underlying the different manifestations of negative selection?
-- Under what conditions is negative selection preferable to positive selection?
-- What forms of asymmetric knowledge favour elimination?
-- How should negative tests be selected, ordered, and validated?
-- When should elimination be reversible?
-- How can negative selection discover genuinely novel outcomes?
-- When does selective elimination degrade rather than improve a system?
-- How can negative and positive selection be combined most effectively?
