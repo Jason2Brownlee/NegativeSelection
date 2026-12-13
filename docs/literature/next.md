@@ -1,12 +1,6 @@
 # Next 10 Literature Reviews
 
 
-
-8. **Gabora (2010) — Why Blind-Variation and Selective-Retention Is an Inappropriate Explanatory Framework for Creativity.**
-   [PDF](https://arxiv.org/pdf/1409.2210)
-
-   **Focus:** Criticism of general selectionist explanations. Challenges the application of Campbell's framework to creative thought. Investigate whether candidate generation, transformation, and evaluation can meaningfully be separated, and whether selection explains novelty or merely describes part of the creative process.
-
 9. **Danchin, Binder and Noria (2011) — Antifragility and Tinkering in Biology (and in Business): Flexibility Provides an Efficient Epigenetic Way to Manage Risk.**
    [PDF](https://www.mdpi.com/2073-4425/2/4/998/pdf)
 

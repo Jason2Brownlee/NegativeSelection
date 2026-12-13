@@ -108,6 +108,7 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Lewin (1947) — Frontiers in Group Dynamics](literature/lewin-1947-frontiers-in-group-dynamics)
 - [Gigerenzer and Goldstein (1996) — Reasoning the Fast and Frugal Way: Models of Bounded Rationality](literature/gigerenzer-goldstein-1996)
 - [Stibor et al. (2005) — Is Negative Selection Appropriate for Anomaly Detection?](literature/stibor-et-al-2005-negative-selection-anomaly-detection)
+- [Smith, diSessa and Roschelle (1994) — Misconceptions Reconceived: A Constructivist Analysis of Knowledge in Transition](literature/smith-disessa-roschelle-1994-misconceptions-reconceived)
 
 **Books:**
 
