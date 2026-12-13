@@ -22,20 +22,11 @@ The catalog's definition and inclusion criterion remain the authority for what c
 
 **Contribution razor**
 
-> Include or pursue material only insofar as it helps characterize, distinguish, explain, predict, evaluate, or exploit a general property of negative selection, or establishes an important condition, limitation, or boundary of its applicability. Its contribution must extend beyond merely demonstrating another instance of the phenomenon.
+> Include or pursue material only insofar as it helps characterize, distinguish, explain, predict, evaluate, or exploit a general property of negative selection, or establishes a condition, limitation, or boundary of its applicability. Where possible, isolate the contribution of selective exclusion from other processes and compare it with meaningful alternatives. The contribution must extend beyond documenting another instance or restating a property of selection generally.
 
-Use the two razors separately. The inclusion razor governs catalog entries; the contribution razor governs the selection of cases, principles, models, readings, experiments, and applications for the synthesis and monograph. A borderline or excluded phenomenon may still be studied as a contrast or counterexample if it clarifies the boundary.
+The inclusion razor governs catalog entries; the contribution razor governs the selection of cases, principles, models, readings, experiments, and applications for the synthesis and monograph. Related or excluded phenomena may be studied where they provide useful contrasts or counterexamples.
 
-Potential contributions include:
-
-- **Unification:** relate independently developed mechanisms through a nontrivial shared structure or a useful distinction.
-- **Generalization:** establish where a property from one domain transfers to others, including its assumptions and exceptions.
-- **Explanation and prediction:** derive or establish properties and conditions governing the effectiveness, cost, dynamics, or failure of selective exclusion.
-- **Comparative advantage:** identify when exclusion is preferable to constructive, positive, random, or hybrid alternatives and when it is not.
-- **Methodological transfer:** use an abstract property or mechanism to improve a method or formulate a new application, and evaluate whether it adds practical value.
-- **Discrimination and limits:** identify counterexamples, non-equivalences, missing conditions, and reasons a proposed abstraction does not generalize.
-
-A contribution need not be a new theorem. It must, however, do identifiable work beyond relabeling existing ideas. Distinguish established results, their proposed cross-domain generalizations, and genuinely new conjectures; check relevant prior theory before asserting originality. Negative results and failures of unification are valuable contributions.
+Valuable contributions include nontrivial unification, cross-domain generalization, explanation, prediction, comparative evaluation, methodological transfer, and the identification of limitations. Distinguish established results, proposed generalizations, and new conjectures; check relevant prior theory before asserting originality. Negative results and failures of unification are valuable contributions.
 
 ## Research questions
 
@@ -110,6 +101,8 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Bolon et al. (2005) — Specificity versus stability in computational protein design](literature/bolon-et-al-2005-negative-selection)
 - [Price (1970) — Selection and Covariance](literature/price-1970-selection-and-covariance)
 - [Price (1995) — The Nature of Selection](literature/price-1995-the-nature-of-selection)
+- [Einhorn and Hogarth (1978) — Confidence in Judgment: Persistence of the Illusion of Validity](literature/einhorn-hogarth-1978-confidence-in-judgment)
+- [Kappler, Roehm and Marrack (1987) — T Cell Tolerance by Clonal Elimination in the Thymus](literature/kappler-et-al-1987)
 
 **Books:**
 

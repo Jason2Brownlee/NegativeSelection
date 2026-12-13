@@ -4,17 +4,6 @@
 
 
 
-2. **Einhorn and Hogarth (1978) — Confidence in Judgment: Persistence of the Illusion of Validity.**
-   [PDF](https://worthylab.org/wp-content/uploads/2020/12/einhorn_hogarth_1978.pdf)
-
-   **Focus:** Selection-induced feedback blindness. When rejected alternatives are never subsequently evaluated, erroneous rejection criteria can become self-reinforcing. This could provide a general account of how negative selection undermines its own capacity for learning, with implications for reversibility, exploration, and criterion validation.
-
-3. (3a.) Kappler, J. W., Roehm, N., & Marrack, P. (1987). **T cell tolerance by clonal elimination in the thymus.** *Cell*, 49(2), 273–280. April 24, 1987.&#x20;
-	- [DOI: 10.1016/0092-8674(87)90568-X](https://doi.org/10.1016/0092-8674\(87\)90568-X?utm_source=chatgpt.com)
-	- [PubMed](https://pubmed.ncbi.nlm.nih.gov/3494522/?utm_source=chatgpt.com)
-
-	**Research relevance:** Foundational experimental evidence for immunological negative selection through the elimination of self-reactive T cells during thymic development. Particularly valuable for distinguishing clonal deletion from functional suppression and understanding the biological foundations of artificial immune systems.
-
 3. **Braess, Nagurney and Wakolbinger (2005) — On a Paradox of Traffic Planning.**
    [PDF](https://homepage.ruhr-uni-bochum.de/Dietrich.Braess/Paradox-BNW.pdf)
 
