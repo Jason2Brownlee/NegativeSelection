@@ -68,6 +68,7 @@ Reviews will be added as they are completed.
 - [Popper (1963) — Conjectures and Refutations: The Growth of Scientific Knowledge](literature/popper-1963-conjectures-and-refutations)
 - [Klotz (2021) — Subtract: The Untapped Science of Less](literature/klotz-2021-subtract)
 - [Ashby (1960) — Design for a Brain](literature/ashby-1960-design-for-a-brain)
+- [Aubin (1991) — Viability Theory](literature/aubin-1991-viability-theory-review)
 
 ## Open questions
 
