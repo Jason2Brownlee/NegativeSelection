@@ -10,6 +10,10 @@ title: Negative Selection Investigation
 
 > Negative selection may provide a general methodology for discovery, choice, and improvement when exclusion criteria are more accessible, reliable, informative, or economical than complete positive specifications, or when targeted removal releases useful capacity or reveals causal structure. Its advantage is conditional on the alternatives, representation, tests, system interactions, and costs of selection errors.
 
+And, helpfully:
+
+> Under certain conditions, knowledge of what is unacceptable, incompatible, unnecessary, or harmful is sufficient to make cumulative progress toward an outcome that cannot yet be fully specified.
+
 This research program seeks to understand the mechanisms underlying this principle, establish the conditions under which it is advantageous, identify its limitations, and investigate how it can be applied to new problems.
 
 This document collects ongoing research into negative selection as a general principle, methodology, and mechanism across science and the humanities. It extends the interdisciplinary [catalogue of negative selection](index.md) through theoretical synthesis, computational experiments, and critical reviews of the literature.
