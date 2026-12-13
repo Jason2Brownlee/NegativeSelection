@@ -110,6 +110,7 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Stibor et al. (2005) — Is Negative Selection Appropriate for Anomaly Detection?](literature/stibor-et-al-2005-negative-selection-anomaly-detection)
 - [Smith, diSessa and Roschelle (1994) — Misconceptions Reconceived: A Constructivist Analysis of Knowledge in Transition](literature/smith-disessa-roschelle-1994-misconceptions-reconceived)
 - [Gabora (2010) — Why Blind-Variation and Selective-Retention Is an Inappropriate Explanatory Framework for Creativity](literature/gabora-2010-bvsr-creativity)
+- [Danchin, Binder and Noria (2011) — Antifragility and Tinkering in Biology (and in Business)](literature/danchin-et-al-2011-antifragility-and-tinkering)
 
 **Books:**
 
