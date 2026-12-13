@@ -56,6 +56,7 @@ Reviews will be added as they are completed.
 - [Campbell (1960) — Blind Variation and Selective Retention in Creative Thought as in Other Knowledge Processes](literature/campbell-1960-blind-variation)
 - [Esponda, Forrest and Helman (2004) — A Formal Framework for Positive and Negative Detection Schemes](literature/esponda-et-al-2004)
 - [Mitchell (1977) — Version Spaces: A Candidate Elimination Approach to Rule Learning](literature/mitchell-1977-version-spaces-review)
+- [Klayman and Ha (1987) — Confirmation, Disconfirmation, and Information in Hypothesis Testing](literature/klayman-ha-1987)
 
 **Books:**
 

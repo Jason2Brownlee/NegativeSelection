@@ -1,7 +1,5 @@
 # Next 10 Literature Reviews
 
-4. Klayman, J., and Ha, Y.-W. (1987). Confirmation, disconfirmation, and information in hypothesis testing. *Psychological Review*, 94(2), 211–228. [DOI](https://doi.org/10.1037/0033-295X.94.2.211) · [PDF](https://bear.warrington.ufl.edu/brenner/mar7588/Papers/klayman-ha-psyrev1987.pdf).
-
 5. Zeller, A., and Hildebrandt, R. (2002). Simplifying and isolating failure-inducing input. *IEEE Transactions on Software Engineering*, 28(2), 183–200. [DOI](https://doi.org/10.1109/32.988498) · [Author's website and PDF](https://www.st.cs.uni-saarland.de/publications/details/zeller-tse-2002/).
 
 6. Tversky, A. (1972). Elimination by aspects: A theory of choice. *Psychological Review*, 79(4), 281–299. [DOI](https://doi.org/10.1037/h0032955).
