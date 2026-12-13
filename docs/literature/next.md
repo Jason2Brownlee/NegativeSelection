@@ -2,10 +2,7 @@
 
 
 
-1. **Price (1995) — The Nature of Selection.**
-   [PDF](https://gwern.net/doc/genetics/selection/natural/1995-price.pdf)
 
-   **Focus:** General theory of selection. Price explicitly envisages a mathematical theory encompassing selection across biological, chemical, and social domains. Perhaps the closest historical antecedent to our own theoretical ambitions. Examine whether his unfinished framework can accommodate negative selection as a distinct mechanism rather than merely the complement of positive selection.
 
 2. **Einhorn and Hogarth (1978) — Confidence in Judgment: Persistence of the Illusion of Validity.**
    [PDF](https://worthylab.org/wp-content/uploads/2020/12/einhorn_hogarth_1978.pdf)

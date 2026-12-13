@@ -109,6 +109,7 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Marques-Silva and Sakallah (1999) — GRASP: A Search Algorithm for Propositional Satisfiability](literature/marques-silva-sakallah-1999-grasp)
 - [Bolon et al. (2005) — Specificity versus stability in computational protein design](literature/bolon-et-al-2005-negative-selection)
 - [Price (1970) — Selection and Covariance](literature/price-1970-selection-and-covariance)
+- [Price (1995) — The Nature of Selection](literature/price-1995-the-nature-of-selection)
 
 **Books:**
 
