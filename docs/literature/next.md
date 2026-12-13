@@ -1,9 +1,5 @@
 # Next 10 Literature Reviews
 
-6. Tversky, A. (1972). Elimination by aspects: A theory of choice. *Psychological Review*, 79(4), 281–299. [DOI](https://doi.org/10.1037/h0032955).
-
-7. Marques-Silva, J. P., and Sakallah, K. A. (1999). GRASP: A search algorithm for propositional satisfiability. *IEEE Transactions on Computers*, 48(5), 506–521. [DOI](https://doi.org/10.1109/12.769433) · [PDF](https://users.encs.concordia.ca/~chvatal/GRASP99.pdf).
-
 8. Bolon, D. N., Grant, R. A., Baker, T. A., and Sauer, R. T. (2005). Specificity versus stability in computational protein design. *Proceedings of the National Academy of Sciences*, 102(36), 12724–12729. [DOI](https://doi.org/10.1073/pnas.0506124102) · [Open-access full text and PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC1200299/).
 
 9. Aubin, J.-P. (1990). A survey of viability theory. *SIAM Journal on Control and Optimization*, 28(4), 749–788. [DOI](https://doi.org/10.1137/0328044).
