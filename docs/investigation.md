@@ -106,6 +106,7 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Kappler, Roehm and Marrack (1987) — T Cell Tolerance by Clonal Elimination in the Thymus](literature/kappler-et-al-1987)
 - [Braess (1968) — On a Paradox of Traffic Planning](literature/braess-1968-traffic-planning)
 - [Lewin (1947) — Frontiers in Group Dynamics](literature/lewin-1947-frontiers-in-group-dynamics)
+- [Gigerenzer and Goldstein (1996) — Reasoning the Fast and Frugal Way: Models of Bounded Rationality](literature/gigerenzer-goldstein-1996)
 
 **Books:**
 

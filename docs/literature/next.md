@@ -2,10 +2,7 @@
 
 
 
-6. **Stibor et al. (2005) — Is Negative Selection Appropriate for Anomaly Detection?**
-   [PDF](https://www.stibor.net/papers/2005/gecco2005c.pdf)
 
-   **Focus:** Direct comparative criticism of negative selection algorithms. Investigate circumstances in which negative representations fail to provide the anticipated informational or computational advantage. Use the findings to challenge and refine the general thesis that undesirable alternatives can be easier to characterize than desirable outcomes.
 
 7. **Smith, diSessa and Roschelle (1994) — Misconceptions Reconceived: A Constructivist Analysis of Knowledge in Transition.**
    [PDF](https://faculty.weber.edu/eamsel/Classes/Practicum/TA%20Practicum/papers/Smith%2C%20DiSessa%2C%20%26%20Roschelle%20%281993-4%29.pdf)
