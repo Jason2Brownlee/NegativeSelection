@@ -1,10 +1,6 @@
 # Next 10 Literature Reviews
 
 
-5. **Gigerenzer and Goldstein (1996) — Reasoning the Fast and Frugal Way: Models of Bounded Rationality.**
-   [PDF](https://web.mit.edu/curhan/www/docs/Articles/biases/Gigerenzer_Goldstein_Reasoning%20Fast%20and%20Frugal.pdf)
-
-   **Focus:** Ecological rationality, selective ignorance, and stopping rules. Examine when decisions based on limited information outperform more comprehensive evaluation. Distinguish genuinely eliminative decision procedures from information omission, satisficing, and ordinary heuristic search. Particularly relevant to the economics of negative selection.
 
 6. **Stibor et al. (2005) — Is Negative Selection Appropriate for Anomaly Detection?**
    [PDF](https://www.stibor.net/papers/2005/gecco2005c.pdf)

@@ -105,6 +105,7 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Einhorn and Hogarth (1978) — Confidence in Judgment: Persistence of the Illusion of Validity](literature/einhorn-hogarth-1978-confidence-in-judgment)
 - [Kappler, Roehm and Marrack (1987) — T Cell Tolerance by Clonal Elimination in the Thymus](literature/kappler-et-al-1987)
 - [Braess (1968) — On a Paradox of Traffic Planning](literature/braess-1968-traffic-planning)
+- [Lewin (1947) — Frontiers in Group Dynamics](literature/lewin-1947-frontiers-in-group-dynamics)
 
 **Books:**
 
