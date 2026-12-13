@@ -1,19 +1,6 @@
 # Next 10 Literature Reviews
 
 
-
-
-
-3. **Braess, Nagurney and Wakolbinger (2005) — On a Paradox of Traffic Planning.**
-   [PDF](https://homepage.ruhr-uni-bochum.de/Dietrich.Braess/Paradox-BNW.pdf)
-
-   **Focus:** Improvement through restriction of possibilities. The English translation of Braess's 1968 paper provides a mathematical example of how removing an available option can improve collective outcomes. Investigate the distinction between shrinking a feasible set and changing the equilibrium behavior of interacting agents.
-
-4. **Lewin (1947) — Frontiers in Group Dynamics: Concept, Method and Reality in Social Science; Social Equilibria and Social Change.**
-   [PDF](https://journals.sagepub.com/doi/pdf/10.1177/001872674700100103)
-
-   **Focus:** Removing restraining forces rather than strengthening driving forces. An independently developed theoretical rationale for subtractive intervention. Investigate why removing obstacles may produce qualitatively different consequences from adding incentives, and whether this extends beyond social psychology.
-
 5. **Gigerenzer and Goldstein (1996) — Reasoning the Fast and Frugal Way: Models of Bounded Rationality.**
    [PDF](https://web.mit.edu/curhan/www/docs/Articles/biases/Gigerenzer_Goldstein_Reasoning%20Fast%20and%20Frugal.pdf)
 

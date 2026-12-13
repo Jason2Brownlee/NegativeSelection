@@ -37,6 +37,17 @@ Valuable contributions include nontrivial unification, cross-domain generalizati
 - **Comparative advantage:** When is exclusion better than equivalent positive representations or constructive methods? When are hybrid processes preferable?
 - **Application:** Can the framework guide the design of effective methods, expose new applications, or predict failures that would otherwise be missed?
 
+## Research sequence
+
+1. Complete the current round of targeted literature reviews, prioritizing theoretical gaps, boundaries, and counterexamples over additional examples.
+2. Develop an initial synthesis from the canonical catalog and completed reviews: mechanism matrix, provisional taxonomy, conceptual and formal framework seeds, propositions, contribution candidates, and open questions.
+3. Investigate the most consequential elements individually through reasoning, mathematical analysis, worked examples, counterexamples, and targeted source verification.
+4. Use computational or empirical investigations to address specific residual questions that the preceding work cannot adequately settle, or to demonstrate a non-obvious property.
+5. Investigate practical applications and cross-domain transfer where the framework provides a concrete reason to expect usefulness.
+6. Develop the monograph from the resulting evidence and theory, revising the outline as the findings require.
+
+This sequence is iterative rather than a rigid pipeline. The catalog remains a living reference. The proposed monograph should select cases that teach the framework, then elaborate its properties and implications. The theory should determine the book's final organization, not the reverse.
+
 ## Synthesis
 
 The immediate objective is a preliminary framework and a prioritized agenda for deeper investigation, rather than a finished theory or monograph.
@@ -52,16 +63,6 @@ Current ideas:
 
 * [Negative Selection — A General Synthesis](synthesis/synthesis)
 
-## Research sequence
-
-1. Complete the current round of targeted literature reviews, prioritizing theoretical gaps, boundaries, and counterexamples over additional examples.
-2. Develop an initial synthesis from the canonical catalog and completed reviews: mechanism matrix, provisional taxonomy, conceptual and formal framework seeds, propositions, contribution candidates, and open questions.
-3. Investigate the most consequential elements individually through reasoning, mathematical analysis, worked examples, counterexamples, and targeted source verification.
-4. Use computational or empirical investigations to address specific residual questions that the preceding work cannot adequately settle, or to demonstrate a non-obvious property.
-5. Investigate practical applications and cross-domain transfer where the framework provides a concrete reason to expect usefulness.
-6. Develop the monograph from the resulting evidence and theory, revising the outline as the findings require.
-
-This sequence is iterative rather than a rigid pipeline. The catalog remains a living reference. The proposed monograph should select cases that teach the framework, then elaborate its properties and implications. The theory should determine the book's final organization, not the reverse.
 
 ## Computational experiments
 
@@ -103,6 +104,7 @@ Reviews will be added as they are completed. The catalog and completed reviews f
 - [Price (1995) — The Nature of Selection](literature/price-1995-the-nature-of-selection)
 - [Einhorn and Hogarth (1978) — Confidence in Judgment: Persistence of the Illusion of Validity](literature/einhorn-hogarth-1978-confidence-in-judgment)
 - [Kappler, Roehm and Marrack (1987) — T Cell Tolerance by Clonal Elimination in the Thymus](literature/kappler-et-al-1987)
+- [Braess (1968) — On a Paradox of Traffic Planning](literature/braess-1968-traffic-planning)
 
 **Books:**
 
