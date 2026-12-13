@@ -2,13 +2,6 @@
 
 
 
-
-
-7. **Smith, diSessa and Roschelle (1994) — Misconceptions Reconceived: A Constructivist Analysis of Knowledge in Transition.**
-   [PDF](https://faculty.weber.edu/eamsel/Classes/Practicum/TA%20Practicum/papers/Smith%2C%20DiSessa%2C%20%26%20Roschelle%20%281993-4%29.pdf)
-
-   **Focus:** The limits of learning by error elimination. Apparently incorrect knowledge may contain productive elements that should be reorganized rather than discarded. Investigate the appropriate unit of rejection, context-dependent validity, and the distinction between eliminating an erroneous inference and destroying useful knowledge.
-
 8. **Gabora (2010) — Why Blind-Variation and Selective-Retention Is an Inappropriate Explanatory Framework for Creativity.**
    [PDF](https://arxiv.org/pdf/1409.2210)
 
