@@ -60,6 +60,7 @@ Reviews will be added as they are completed.
 - [Zeller and Hildebrandt (2002) — Simplifying and Isolating Failure-Inducing Input](literature/zeller-hildebrandt-2002)
 - [Tversky (1972) — Elimination by Aspects: A Theory of Choice](literature/tversky-1972-elimination-by-aspects)
 - [Marques-Silva and Sakallah (1999) — GRASP: A Search Algorithm for Propositional Satisfiability](literature/marques-silva-sakallah-1999-grasp)
+- [Bolon et al. (2005) — Specificity versus stability in computational protein design](literature/bolon-et-al-2005-negative-selection)
 
 **Books:**
 

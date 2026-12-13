@@ -1,7 +1,5 @@
 # Next 10 Literature Reviews
 
-8. Bolon, D. N., Grant, R. A., Baker, T. A., and Sauer, R. T. (2005). Specificity versus stability in computational protein design. *Proceedings of the National Academy of Sciences*, 102(36), 12724–12729. [DOI](https://doi.org/10.1073/pnas.0506124102) · [Open-access full text and PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC1200299/).
-
 9. Aubin, J.-P. (1990). A survey of viability theory. *SIAM Journal on Control and Optimization*, 28(4), 749–788. [DOI](https://doi.org/10.1137/0328044).
 
 10. Price, G. R. (1970). Selection and covariance. *Nature*, 227, 520–521. [DOI](https://doi.org/10.1038/227520a0) · [PDF](https://dynamics.org/Altenberg/LIBRARY/REPRINTS/Price_selection_Nature.1970.pdf).
